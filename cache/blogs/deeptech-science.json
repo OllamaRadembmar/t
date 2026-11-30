@@ -3894,7 +3894,20 @@
    "api": true,
    "hasbody": true,
    "ppl": []
+  },
+  "https://pepmartorell.substack.com/p/domingo-de-largo-plazo": {
+   "t": "Domingo de largo plazo",
+   "url": "https://pepmartorell.substack.com/p/domingo-de-largo-plazo",
+   "sub": "En 1985, Carl Sagan pidió al Senado norteamericano algo que hoy sigue siendo difícil: decidir hoy pensando en quien todavía no vota",
+   "date": "2026-11-29",
+   "cover": "https://substackcdn.com/image/youtube/w_728,c_limit/Wp-WiNXH6hI",
+   "words": 494,
+   "paid": false,
+   "slug": "domingo-de-largo-plazo",
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   }
  },
- "updated": "2026-11-27T21:57:30+00:00"
+ "updated": "2026-11-30T09:54:59+00:00"
 }

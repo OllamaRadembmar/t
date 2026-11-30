@@ -209,7 +209,9 @@
    "slug": "a26-joan-gallardo",
    "api": true,
    "hasbody": true,
-   "ppl": []
+   "ppl": [
+    "tolstoi"
+   ]
   },
   "https://www.aprendizajeinfinito.com/p/textos-seleccionados-sobre-la-atencion": {
    "t": "Textos seleccionados sobre la atención de Simone Weil",
@@ -4767,7 +4769,18 @@
    "api": true,
    "hasbody": true,
    "ppl": []
+  },
+  "https://www.aprendizajeinfinito.com/p/atender-a-lo-que-hacemos": {
+   "t": "Atender a lo que hacemos",
+   "url": "https://www.aprendizajeinfinito.com/p/atender-a-lo-que-hacemos",
+   "sub": "[Viaje] La disciplina del impulso | Disertaciones de Epicteto #3",
+   "date": "2026-11-29",
+   "cover": "https://substack-post-media.s3.amazonaws.com/public/images/58133303-5ef8-4c64-8b85-75b927824ab9_1280x2276.jpeg",
+   "words": 1948,
+   "paid": true,
+   "slug": "atender-a-lo-que-hacemos",
+   "api": true
   }
  },
- "updated": "2026-11-27T21:57:30+00:00"
+ "updated": "2026-11-30T09:54:55+00:00"
 }

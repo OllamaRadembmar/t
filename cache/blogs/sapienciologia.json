@@ -169,7 +169,9 @@
    "slug": "el-tiempo-de-la-razon",
    "api": true,
    "hasbody": true,
-   "ppl": []
+   "ppl": [
+    "heidegger"
+   ]
   },
   "https://sergioparra.substack.com/p/por-que-colecciono-cosas-adorables": {
    "t": "Por qué colecciono cosas adorables",
@@ -592,7 +594,7 @@
    "date": "2026-07-30",
    "cover": "https://substackcdn.com/image/fetch/$s_!LXHY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F44f38448-9bcd-4694-ad8c-cab942fb6872_1200x675.jpeg",
    "words": 2657,
-   "paid": false,
+   "paid": true,
    "slug": "quiero-olvidar-que-quiero-olvidar",
    "api": true,
    "hasbody": true,
@@ -4382,7 +4384,20 @@
    "paid": true,
    "slug": "coming-soon",
    "api": true
+  },
+  "https://sergioparra.substack.com/p/la-civilizacion-sabe-mas-de-lo-que": {
+   "t": "La civilización sabe más de lo que es capaz de hacer y el “suélteme el brazo, señora” de los mesías",
+   "url": "https://sergioparra.substack.com/p/la-civilizacion-sabe-mas-de-lo-que",
+   "sub": "Las ideas políticas no compiten entre sí bajo las mismas presiones selectivas que las teorías científicas. ",
+   "date": "2026-11-28",
+   "cover": "https://substackcdn.com/image/fetch/$s_!qEuN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdabf2ae7-ac84-46ac-b168-bddeed929fb2_1536x1024.png",
+   "words": 1475,
+   "paid": false,
+   "slug": "la-civilizacion-sabe-mas-de-lo-que",
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   }
  },
- "updated": "2026-11-27T21:57:30+00:00"
+ "updated": "2026-11-30T09:54:56+00:00"
 }

@@ -2346,7 +2346,8 @@
    "words": 2059,
    "paid": false,
    "slug": "either-philosophers-become-kings",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/thinking-ahead-to-2026s-read-alongs": {
    "t": "Thinking Ahead to 2026's Read-Alongs",
@@ -2357,7 +2358,8 @@
    "words": 386,
    "paid": false,
    "slug": "thinking-ahead-to-2026s-read-alongs",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/a-special-appeal-support-small-presses": {
    "t": "A Special Appeal: Support Small Presses",
@@ -2368,7 +2370,11 @@
    "words": 590,
    "paid": false,
    "slug": "a-special-appeal-support-small-presses",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": [
+    "heidegger"
+   ]
   },
   "https://jaredhenderson.substack.com/p/becoming-freemen-of-a-spacious-world": {
    "t": "Becoming freemen of a spacious world",
@@ -2379,7 +2385,9 @@
    "words": 911,
    "paid": false,
    "slug": "becoming-freemen-of-a-spacious-world",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/college-is-just-how-well-i-can-use": {
    "t": "Two Horror Stories from the AI Wars",
@@ -2401,7 +2409,8 @@
    "words": 1637,
    "paid": false,
    "slug": "that-all-these-women-shall-be-wives",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/a-company-wanted-to-make-an-ai-clone": {
    "t": "A company wanted to make an AI clone of me. Here's what I said.",
@@ -2412,7 +2421,8 @@
    "words": 1066,
    "paid": false,
    "slug": "a-company-wanted-to-make-an-ai-clone",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/they-must-reject-any-radical-innovation": {
    "t": "They must reject any radical innovation | Plato's Republic, Book IV",
@@ -2423,7 +2433,8 @@
    "words": 1746,
    "paid": false,
    "slug": "they-must-reject-any-radical-innovation",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/readingwatchinglistening-april-2025": {
    "t": "Reading/Watching/Listening | April 2025",
@@ -2445,7 +2456,9 @@
    "words": 370,
    "paid": false,
    "slug": "its-official-im-writing-a-book-and",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/ryan-holiday-did-the-right-thing": {
    "t": "Ryan Holiday did the right thing",
@@ -2456,7 +2469,8 @@
    "words": 476,
    "paid": false,
    "slug": "ryan-holiday-did-the-right-thing",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-right-to-oblivion-an-interview": {
    "t": "The Right to Oblivion | An Interview with Lowry Pressly on Privacy, Secrecy, and Online Lives",
@@ -2467,7 +2481,9 @@
    "words": 172,
    "paid": false,
    "slug": "the-right-to-oblivion-an-interview",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/for-bridget": {
    "t": "For Bridget",
@@ -2478,7 +2494,9 @@
    "words": 602,
    "paid": false,
    "slug": "for-bridget",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/if-anyone-is-entitled-to-tell-lies": {
    "t": "\"If anyone is entitled to tell lies, the rulers of the city are\" | Plato's Republic, Book 3",
@@ -2489,7 +2507,8 @@
    "words": 1494,
    "paid": false,
    "slug": "if-anyone-is-entitled-to-tell-lies",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/taking-your-education-into-your-own": {
    "t": "Taking your education into your own hands",
@@ -2500,7 +2519,9 @@
    "words": 1334,
    "paid": false,
    "slug": "taking-your-education-into-your-own",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/we-are-the-founders-of-a-city-platos": {
    "t": "\"We are the founders of a city\" | Plato's Republic, Book 2",
@@ -2511,7 +2532,9 @@
    "words": 1929,
    "paid": false,
    "slug": "we-are-the-founders-of-a-city-platos",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/reading-journals": {
    "t": "Tell me about your reading journals",
@@ -2522,7 +2545,8 @@
    "words": 752,
    "paid": false,
    "slug": "reading-journals",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/we-are-trying-to-define-the-whole": {
    "t": "\"We are trying to define the whole conduct of life\" | Plato's Republic, Book 1",
@@ -2533,7 +2557,8 @@
    "words": 1115,
    "paid": false,
    "slug": "we-are-trying-to-define-the-whole",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/information-overload-is-nothing-new": {
    "t": "Information overload is nothing new",
@@ -2544,7 +2569,8 @@
    "words": 769,
    "paid": false,
    "slug": "information-overload-is-nothing-new",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/tell-me-what-youre-reading": {
    "t": "Tell me what you're reading",
@@ -2555,7 +2581,9 @@
    "words": 107,
    "paid": false,
    "slug": "tell-me-what-youre-reading",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/reading-watching-listening-march": {
    "t": "Reading, Watching, Listening | March, 2025",
@@ -2577,7 +2605,8 @@
    "words": 887,
    "paid": false,
    "slug": "there-is-no-oracle",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/and-the-winner-is": {
    "t": "And the winner is...",
@@ -2588,7 +2617,9 @@
    "words": 273,
    "paid": false,
    "slug": "and-the-winner-is",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/the-zoom-calls-for-the-dispossessed": {
    "t": "The Zoom calls for The Dispossessed",
@@ -2610,7 +2641,9 @@
    "words": 755,
    "paid": false,
    "slug": "buy-your-child-an-instrument",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/im-going-to-go-unbuild-walls-the": {
    "t": "\"I'm going to go unbuild walls\" | The Dispossessed, Chapters 10-13",
@@ -2621,7 +2654,8 @@
    "words": 1475,
    "paid": false,
    "slug": "im-going-to-go-unbuild-walls-the",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-many-covers-of-the-dispossessed": {
    "t": "The (Many) Covers of The Dispossessed",
@@ -2632,7 +2666,9 @@
    "words": 1517,
    "paid": false,
    "slug": "the-many-covers-of-the-dispossessed",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/werner-heisenberg-the-philosophers": {
    "t": "Werner Heisenberg: The Philosopher’s Scientist",
@@ -2643,7 +2679,8 @@
    "words": 2381,
    "paid": false,
    "slug": "werner-heisenberg-the-philosophers",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/getting-ready-for-platos-republic": {
    "t": "Getting Ready for Plato's Republic",
@@ -2654,7 +2691,9 @@
    "words": 752,
    "paid": false,
    "slug": "getting-ready-for-platos-republic",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/you-can-only-be-the-revolution-the": {
    "t": "\"You can only be the Revolution\" | The Dispossessed, Chapters 7-9",
@@ -2665,7 +2704,8 @@
    "words": 1354,
    "paid": false,
    "slug": "you-can-only-be-the-revolution-the",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/first-steps-toward-writing-my-book": {
    "t": "First steps toward writing my book",
@@ -2687,7 +2727,8 @@
    "words": 1347,
    "paid": false,
    "slug": "your-habit-of-approaching-everybody",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/intellectual-projects": {
    "t": "Intellectual Projects",
@@ -2698,7 +2739,9 @@
    "words": 1438,
    "paid": false,
    "slug": "intellectual-projects",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/where-then-is-truth-the-dispossessed": {
    "t": "\"Where, then, is Truth?\" | The Dispossessed, Chapters 1-3",
@@ -2709,7 +2752,8 @@
    "words": 994,
    "paid": false,
    "slug": "where-then-is-truth-the-dispossessed",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/books-worth-your-time-vol-10": {
    "t": "Books Worth Your Time, Vol. 10",
@@ -2731,7 +2775,9 @@
    "words": 1088,
    "paid": false,
    "slug": "getting-ready-for-the-dispossessed",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/the-rise-and-fall-of-henri-bergson": {
    "t": "The Rise and Fall of Henri Bergson",
@@ -2742,7 +2788,8 @@
    "words": 234,
    "paid": false,
    "slug": "the-rise-and-fall-of-henri-bergson",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/final-thoughts-on-the-human-condition": {
    "t": "Final Thoughts on The Human Condition",
@@ -2753,7 +2800,9 @@
    "words": 1170,
    "paid": false,
    "slug": "final-thoughts-on-the-human-condition",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/reading-watching-listening-january": {
    "t": "Reading, Watching, Listening: January 2025",
@@ -2775,7 +2824,8 @@
    "words": 996,
    "paid": false,
    "slug": "the-vita-activa-and-the-modern-age-852",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/why-i-love-ursula-k-le-guin": {
    "t": "Why I love Ursula K. Le Guin",
@@ -2786,7 +2836,9 @@
    "words": 1030,
    "paid": false,
    "slug": "why-i-love-ursula-k-le-guin",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/the-vita-activa-and-the-modern-age": {
    "t": "The Vita Activa and the Modern Age, Pt 1",
@@ -2797,7 +2849,9 @@
    "words": 898,
    "paid": false,
    "slug": "the-vita-activa-and-the-modern-age",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/we-should-be-grateful-for-all-those": {
    "t": "We should be grateful for all those bad books",
@@ -2808,7 +2862,8 @@
    "words": 1814,
    "paid": false,
    "slug": "we-should-be-grateful-for-all-those",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/action-pt-2-the-human-condition": {
    "t": "Action, Pt 2 | The Human Condition",
@@ -2819,7 +2874,8 @@
    "words": 1047,
    "paid": false,
    "slug": "action-pt-2-the-human-condition",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/greatness-and-action-in-the-human": {
    "t": "Greatness and Action in The Human Condition | The Zoom Call Wrap-Up",
@@ -2841,7 +2897,8 @@
    "words": 1071,
    "paid": false,
    "slug": "action-the-human-condition-chapter",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/starting-the-enneads": {
    "t": "Starting the Enneads",
@@ -2863,7 +2920,9 @@
    "words": 141,
    "paid": false,
    "slug": "a-new-years-deal-from-commonplace",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/successes-and-failures-2024-edition": {
    "t": "Successes and Failures - 2024 Edition",
@@ -2907,7 +2966,8 @@
    "words": 1037,
    "paid": false,
    "slug": "work-the-human-condition-chapter",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-best-books-i-read-in-2024": {
    "t": "The Best Books I Read in 2024",
@@ -2918,7 +2978,9 @@
    "words": 106,
    "paid": false,
    "slug": "the-best-books-i-read-in-2024",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/the-2024-commonplace-philosophy-gift": {
    "t": "The 2024 Commonplace Philosophy Gift Guide",
@@ -2940,7 +3002,9 @@
    "words": 1375,
    "paid": false,
    "slug": "labor-the-human-condition-chapter",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/9-reading-ideas-for-2025": {
    "t": "9 Reading Ideas for 2025",
@@ -2951,7 +3015,8 @@
    "words": 1506,
    "paid": false,
    "slug": "9-reading-ideas-for-2025",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-public-and-private-realm-the": {
    "t": "The Public and Private Realm | The Human Condition, Chapter 2",
@@ -2962,7 +3027,9 @@
    "words": 1103,
    "paid": false,
    "slug": "the-public-and-private-realm-the",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/thank-you": {
    "t": "Thank You",
@@ -2973,7 +3040,8 @@
    "words": 336,
    "paid": false,
    "slug": "thank-you",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-human-condition-chapter-1": {
    "t": "The Human Condition, Chapter 1",
@@ -2984,7 +3052,11 @@
    "words": 1227,
    "paid": false,
    "slug": "the-human-condition-chapter-1",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": [
+    "heidegger"
+   ]
   },
   "https://jaredhenderson.substack.com/p/on-cormac-mccarthy-and-augusta-britt": {
    "t": "On Cormac McCarthy and Augusta Britt",
@@ -2995,7 +3067,8 @@
    "words": 51,
    "paid": false,
    "slug": "on-cormac-mccarthy-and-augusta-britt",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-humanities-continue-to-die-in": {
    "t": "The humanities continue to die (in academia, at least)",
@@ -3006,7 +3079,8 @@
    "words": 594,
    "paid": false,
    "slug": "the-humanities-continue-to-die-in",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/only-half-of-us-adults-read-at-least": {
    "t": "Only half of US adults read at least one book per year",
@@ -3017,7 +3091,8 @@
    "words": 610,
    "paid": false,
    "slug": "only-half-of-us-adults-read-at-least",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/announcing-the-commonplace-philosophy": {
    "t": "Announcing the Commonplace Philosophy Reading Grant",
@@ -3028,7 +3103,9 @@
    "words": 586,
    "paid": false,
    "slug": "announcing-the-commonplace-philosophy",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/the-next-read-along-hannah-arendts": {
    "t": "The next read-along: Hannah Arendt's The Human Condition",
@@ -3039,7 +3116,9 @@
    "words": 554,
    "paid": false,
    "slug": "the-next-read-along-hannah-arendts",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/take-some-time-to-think": {
    "t": "Take some time to think",
@@ -3050,7 +3129,8 @@
    "words": 589,
    "paid": false,
    "slug": "take-some-time-to-think",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/questions-and-answers-vol-1": {
    "t": "Questions & Answers, Vol. 1",
@@ -3094,7 +3174,9 @@
    "words": 1063,
    "paid": false,
    "slug": "final-thoughts-mrs-dalloway-part",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/october-reads": {
    "t": "October Reads",
@@ -3116,7 +3198,9 @@
    "words": 891,
    "paid": false,
    "slug": "replacing-our-relationships-with",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/the-deceptively-familiar-mrs-dalloway": {
    "t": "The deceptively familiar | Mrs Dalloway, Part 3",
@@ -3127,7 +3211,8 @@
    "words": 810,
    "paid": false,
    "slug": "the-deceptively-familiar-mrs-dalloway",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/i-need-to-reschedule-our-members": {
    "t": "I need to reschedule our members-only call",
@@ -3149,7 +3234,9 @@
    "words": 1438,
    "paid": false,
    "slug": "the-life-of-the-mind-is-for-everyone",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/the-death-of-the-soul-mrs-dalloway": {
    "t": "The death of the soul | Mrs Dalloway, Pt. 2",
@@ -3160,7 +3247,8 @@
    "words": 1218,
    "paid": false,
    "slug": "the-death-of-the-soul-mrs-dalloway",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/philosophy-in-the-emergency-room": {
    "t": "Philosophy in the Emergency Room",
@@ -3193,7 +3281,8 @@
    "words": 1164,
    "paid": false,
    "slug": "remember-my-party-to-night-mrs-dalloway",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/for-a-minute-there-i-lost-myself": {
    "t": "For a minute there, I lost myself",
@@ -3215,7 +3304,8 @@
    "words": 1181,
    "paid": false,
    "slug": "we-need-the-humanities-more-than",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/announcing-our-future-philosophical": {
    "t": "Our 2024-2025 philosophical read-alongs",
@@ -3226,7 +3316,9 @@
    "words": 899,
    "paid": false,
    "slug": "announcing-our-future-philosophical",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://jaredhenderson.substack.com/p/things-are-changing-around-here": {
    "t": "Things are changing around here",
@@ -4549,5 +4641,5 @@
    "api": true
   }
  },
- "updated": "2026-11-30T09:49:14+00:00"
+ "updated": "2026-11-30T09:57:32+00:00"
 }

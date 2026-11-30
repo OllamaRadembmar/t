@@ -1789,7 +1789,8 @@
    "words": 699,
    "paid": false,
    "slug": "13873015_future-today-067",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13872339_future-today-066": {
    "t": "Future Today #066 - Regeneración. IA. Escenarios. Futuros",
@@ -1800,7 +1801,8 @@
    "words": 739,
    "paid": false,
    "slug": "13872339_future-today-066",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13871335_future-today-065": {
    "t": "Future Today #065 - Harari. Prime Air. Design Fiction. Levitar",
@@ -1811,7 +1813,9 @@
    "words": 680,
    "paid": false,
    "slug": "13871335_future-today-065",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.futuretoday.es/p/13870639_future-today-064": {
    "t": "Future Today #064 - Ficción. Metaverso. LaMDA. Upgrade",
@@ -1822,7 +1826,8 @@
    "words": 791,
    "paid": false,
    "slug": "13870639_future-today-064",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13869635_future-today-063": {
    "t": "Future Today #063 - Prospectiva. Transhumanismo. Regeneración",
@@ -1833,7 +1838,8 @@
    "words": 830,
    "paid": false,
    "slug": "13869635_future-today-063",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13868871_future-today-062": {
    "t": "Future Today #062 - Upgrade. Estrategia. Transhumanismo. Marte",
@@ -1844,7 +1850,8 @@
    "words": 777,
    "paid": false,
    "slug": "13868871_future-today-062",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13867839_future-today-061": {
    "t": "Future Today #061 - Omniverse. Estudios de Futuros. Genómica",
@@ -1855,7 +1862,8 @@
    "words": 687,
    "paid": false,
    "slug": "13867839_future-today-061",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13841455_future-today-060": {
    "t": "Future Today #060 - Computación ubicua. Ley de la AI. Futuro del trabajo",
@@ -1866,7 +1874,8 @@
    "words": 608,
    "paid": false,
    "slug": "13841455_future-today-060",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13840475_future-today-059": {
    "t": "Future Today #059 - Predicciones, Complejidad, Eterna juventud, Agujero negro",
@@ -1877,7 +1886,8 @@
    "words": 766,
    "paid": false,
    "slug": "13840475_future-today-059",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13832951_future-today-058": {
    "t": "Future Today #058 - Musk, Empatía Artificial, Criptomillonarios, Tiempo",
@@ -1888,7 +1898,9 @@
    "words": 795,
    "paid": false,
    "slug": "13832951_future-today-058",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.futuretoday.es/p/13831723_future-today-057": {
    "t": "Future Today #057 - DALL-E 2, Politopías, Pensamiento crítico, Libros",
@@ -1899,7 +1911,8 @@
    "words": 709,
    "paid": false,
    "slug": "13831723_future-today-057",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13830531_future-today-056": {
    "t": "Future Today #056 - Inmortalidad, Holoportación, Futuro Verde",
@@ -1910,7 +1923,8 @@
    "words": 720,
    "paid": false,
    "slug": "13830531_future-today-056",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13810131_future-today-055": {
    "t": "Future Today #055 - Cambio climático, Cuántico, China, Liderazgo",
@@ -1921,7 +1935,8 @@
    "words": 705,
    "paid": false,
    "slug": "13810131_future-today-055",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13727399_future-today-054": {
    "t": "Future Today #054 - Ucrania, ESG, Propósito, AGI",
@@ -1932,7 +1947,8 @@
    "words": 720,
    "paid": false,
    "slug": "13727399_future-today-054",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13725971_future-today-053": {
    "t": "Future Today #053 - Tendencias Tech, Green Skills, Estado de la IA",
@@ -1943,7 +1959,8 @@
    "words": 669,
    "paid": false,
    "slug": "13725971_future-today-053",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13724959_future-today-052": {
    "t": "Future Today #052 - LQVD, Neuralink, CleanTech, Otros Futuros",
@@ -1954,7 +1971,8 @@
    "words": 611,
    "paid": false,
    "slug": "13724959_future-today-052",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13723855_future-today-051": {
    "t": "Future Today #051 - Tendencias, 2050, MIT, Decentraland",
@@ -1965,7 +1983,8 @@
    "words": 594,
    "paid": false,
    "slug": "13723855_future-today-051",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13721091_future-today-050": {
    "t": "Future Today #050 - Harari, Foresight, Metaverse Manifesto, Deep Tech",
@@ -1976,7 +1995,8 @@
    "words": 646,
    "paid": false,
    "slug": "13721091_future-today-050",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13719655_future-today-049": {
    "t": "Future Today #049 - Transhumanismo sostenible, Cisnes Negros, Neuralink",
@@ -1987,7 +2007,9 @@
    "words": 577,
    "paid": false,
    "slug": "13719655_future-today-049",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.futuretoday.es/p/13712043_future-today-048": {
    "t": "Future Today #048 - Hábitos, Riesgos Globales, Metaverso",
@@ -1998,7 +2020,8 @@
    "words": 628,
    "paid": false,
    "slug": "13712043_future-today-048",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13644687_future-today-047": {
    "t": "Future Today #047 - Diseño Especulativo, Regeneración, Creatividad Artificial",
@@ -2009,7 +2032,8 @@
    "words": 583,
    "paid": false,
    "slug": "13644687_future-today-047",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13613671_future-today-046": {
    "t": "Future Today #046 - Telos, Escenarios, Memoria, AI",
@@ -2020,7 +2044,8 @@
    "words": 731,
    "paid": false,
    "slug": "13613671_future-today-046",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13553643_future-today-045": {
    "t": "Future Today #045 - Sensemaking, Disnovation, Sophia, Zara",
@@ -2031,7 +2056,8 @@
    "words": 631,
    "paid": false,
    "slug": "13553643_future-today-045",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13490339_future-today-044": {
    "t": "Future Today #044 - Trends, Web3, Ministerio del futuro",
@@ -2042,7 +2068,8 @@
    "words": 774,
    "paid": false,
    "slug": "13490339_future-today-044",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13487259_future-today-043": {
    "t": "Future Today #043 - DeepMind, Moonshot, Tecnobillonarios",
@@ -2053,7 +2080,8 @@
    "words": 594,
    "paid": false,
    "slug": "13487259_future-today-043",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13484579_future-today-042": {
    "t": "Future Today #042 - GPT-3, ADN, Marcos Mentales, Robots",
@@ -2064,7 +2092,8 @@
    "words": 767,
    "paid": false,
    "slug": "13484579_future-today-042",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13481755_future-today-041": {
    "t": "Future Today #041 - Space Ethicists, Cynefin, Robotaxi",
@@ -2075,7 +2104,9 @@
    "words": 696,
    "paid": false,
    "slug": "13481755_future-today-041",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.futuretoday.es/p/13478463_future-today-040": {
    "t": "Future Today #040 - Metaverso, NFT, Prospectiva",
@@ -2086,7 +2117,9 @@
    "words": 620,
    "paid": false,
    "slug": "13478463_future-today-040",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.futuretoday.es/p/13475467_future-today-039": {
    "t": "Future Today #039 - Metaverso, Prehistoria, Toolkit",
@@ -2097,7 +2130,8 @@
    "words": 621,
    "paid": false,
    "slug": "13475467_future-today-039",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13472579_future-today-038": {
    "t": "Future Today #038 - Dinosaurio, XAI, Postales del Futuro",
@@ -2108,7 +2142,9 @@
    "words": 790,
    "paid": false,
    "slug": "13472579_future-today-038",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.futuretoday.es/p/13469475_future-today-037": {
    "t": "Future Today #037 - Meta, Estudios de Futuros, Era Metazoica",
@@ -2119,7 +2155,8 @@
    "words": 682,
    "paid": false,
    "slug": "13469475_future-today-037",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13466863_future-today-036": {
    "t": "Future Today #036 - Prospectiva, Sinestesia, Future Game",
@@ -2130,7 +2167,11 @@
    "words": 649,
    "paid": false,
    "slug": "13466863_future-today-036",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": [
+    "veliz"
+   ]
   },
   "https://www.futuretoday.es/p/13463955_future-today-035": {
    "t": "Future Today #035 - Mazzucato, Hologramas, Tecnología Ética",
@@ -2141,7 +2182,8 @@
    "words": 664,
    "paid": false,
    "slug": "13463955_future-today-035",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13461255_future-today-034": {
    "t": "Future Today #034 - Sistemas complejos, Anti-Gravedad, Metaverso",
@@ -2152,7 +2194,9 @@
    "words": 733,
    "paid": false,
    "slug": "13461255_future-today-034",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.futuretoday.es/p/13458231_future-today-033": {
    "t": "Future Today #033 - Transhuman Coin, IA, Cityhawk",
@@ -2163,7 +2207,8 @@
    "words": 564,
    "paid": false,
    "slug": "13458231_future-today-033",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13454743_future-today-032": {
    "t": "Future Today #032 - Tele-driving, sueños, Estados 4.0, Eno",
@@ -2174,7 +2219,8 @@
    "words": 709,
    "paid": false,
    "slug": "13454743_future-today-032",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13451771_future-today-031": {
    "t": "Future Today #031 - Paradojas, Mamuts, Biohacking",
@@ -2185,7 +2231,9 @@
    "words": 746,
    "paid": false,
    "slug": "13451771_future-today-031",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.futuretoday.es/p/13448715_future-today-030": {
    "t": "Future Today #030 - Metaverso, NFT, TeslaBot, Longevidad",
@@ -2196,7 +2244,8 @@
    "words": 797,
    "paid": false,
    "slug": "13448715_future-today-030",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13432963_future-today-029": {
    "t": "Future Today #029 - TecnoCreatividad, Robots, Espías, Cerebro",
@@ -2207,7 +2256,9 @@
    "words": 639,
    "paid": false,
    "slug": "13432963_future-today-029",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.futuretoday.es/p/13430747_future-today-028": {
    "t": "Future Today #028 - Good Future, Reset capitalism, Borg",
@@ -2218,7 +2269,8 @@
    "words": 681,
    "paid": false,
    "slug": "13430747_future-today-028",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13428639_future-today-027": {
    "t": "Future Today #027 - Antropoceno, Diseño Especulativo, Futuristas",
@@ -2229,7 +2281,9 @@
    "words": 648,
    "paid": false,
    "slug": "13428639_future-today-027",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.futuretoday.es/p/13425739_future-today-026": {
    "t": "Future Today #026 - Células del tiempo, Postnormalidad, CRISPR",
@@ -2240,7 +2294,8 @@
    "words": 663,
    "paid": false,
    "slug": "13425739_future-today-026",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13423079_future-today-025": {
    "t": "Future Today #025 - Ficción climática, Robots, Utopías, 2050",
@@ -2251,7 +2306,9 @@
    "words": 637,
    "paid": false,
    "slug": "13423079_future-today-025",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.futuretoday.es/p/13420231_future-today-024": {
    "t": "Future Today #024 - Top Trends, Complexity, Futures Fallacies",
@@ -2262,7 +2319,8 @@
    "words": 712,
    "paid": false,
    "slug": "13420231_future-today-024",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13417479_future-today-023": {
    "t": "Future Today #023 - CRISPR, Ciencia Fricción, Superflux, ODS",
@@ -2273,7 +2331,9 @@
    "words": 813,
    "paid": false,
    "slug": "13417479_future-today-023",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.futuretoday.es/p/13414239_future-today-022": {
    "t": "Future Today #022 - Forbes, China, Stakeholder Capitalism, Protopia",
@@ -2284,7 +2344,8 @@
    "words": 625,
    "paid": false,
    "slug": "13414239_future-today-022",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13410955_future-today-021": {
    "t": "Future Today #021 - Geoestrategia, electricidad inalámbrica, post-humano",
@@ -2295,7 +2356,8 @@
    "words": 753,
    "paid": false,
    "slug": "13410955_future-today-021",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13407691_future-today-020": {
    "t": "Future Today #020 - Cyberpunk, IA, Post-COVID, Gucci",
@@ -2306,7 +2368,9 @@
    "words": 826,
    "paid": false,
    "slug": "13407691_future-today-020",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.futuretoday.es/p/13404335_future-today-019": {
    "t": "Future Today #019 - España 2050, Earth 2, GPT-3, Cerebro",
@@ -2317,7 +2381,8 @@
    "words": 604,
    "paid": false,
    "slug": "13404335_future-today-019",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13400935_future-today-018": {
    "t": "Future Today #018 - Transhumanismo, IA Ético, Hyperloop",
@@ -2328,7 +2393,9 @@
    "words": 612,
    "paid": false,
    "slug": "13400935_future-today-018",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.futuretoday.es/p/13398035_future-today-017": {
    "t": "Future Today #017 - Misinformation, Blue Origin, Beyond Net Zero",
@@ -2339,7 +2406,8 @@
    "words": 555,
    "paid": false,
    "slug": "13398035_future-today-017",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13394495_future-today-016": {
    "t": "Future Today #016 - Ciencia Ficción, 5ª dimensión, CRISPR",
@@ -2350,7 +2418,9 @@
    "words": 577,
    "paid": false,
    "slug": "13394495_future-today-016",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.futuretoday.es/p/13390987_future-today-015": {
    "t": "Future Today #015 - Kahneman, Metaverso, Regulación IA, Singularidad",
@@ -2361,7 +2431,8 @@
    "words": 612,
    "paid": false,
    "slug": "13390987_future-today-015",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13387923_future-today-014": {
    "t": "Future Today #014 - Neuralink, Macrohistoria, Tendencias 2040",
@@ -2372,7 +2443,9 @@
    "words": 660,
    "paid": false,
    "slug": "13387923_future-today-014",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.futuretoday.es/p/13384819_future-today-013": {
    "t": "Future Today #013 - ARNm, Multiverso, MIT, SciFi",
@@ -2383,7 +2456,9 @@
    "words": 666,
    "paid": false,
    "slug": "13384819_future-today-013",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.futuretoday.es/p/13382215_future-today-012": {
    "t": "Future Today #012 - Moonshots, Fusión Nuclear, HAL",
@@ -2394,7 +2469,8 @@
    "words": 752,
    "paid": false,
    "slug": "13382215_future-today-012",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13377635_future-today-011": {
    "t": "Future Today #011 - Paradojas, Harari, Escenarios, CX",
@@ -2405,7 +2481,8 @@
    "words": 665,
    "paid": false,
    "slug": "13377635_future-today-011",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13373099_future-today-010": {
    "t": "Future Today #010 - NFTs, VR, Fusión Directa, Capitalismo",
@@ -2416,7 +2493,8 @@
    "words": 737,
    "paid": false,
    "slug": "13373099_future-today-010",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13368811_future-today-009": {
    "t": "Future Today #009 - Mesh, Computación Neuromórfica, Grafeno",
@@ -2427,7 +2505,9 @@
    "words": 704,
    "paid": false,
    "slug": "13368811_future-today-009",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.futuretoday.es/p/13363583_future-today-008": {
    "t": "Future Today #008 - Psicohistoria, Deep Nostalgia, Harari, Huxley",
@@ -2438,7 +2518,8 @@
    "words": 715,
    "paid": false,
    "slug": "13363583_future-today-008",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13359371_future-today-007": {
    "t": "Future Today #007 - FutureThing, Complejidad, Harari & Bregman",
@@ -2518,5 +2599,5 @@
    "api": true
   }
  },
- "updated": "2026-11-30T09:42:34+00:00"
+ "updated": "2026-11-30T09:56:20+00:00"
 }

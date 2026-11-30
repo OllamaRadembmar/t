@@ -37,7 +37,9 @@
    "slug": "you-should-start-praying-before-using",
    "api": true,
    "hasbody": true,
-   "ppl": []
+   "ppl": [
+    "william-james"
+   ]
   },
   "https://existentialespresso.substack.com/p/you-are-born-to-be-a-creative-hero": {
    "t": "You Are Born to Be a Creative Hero, Not a KPI-Chasing Self-Optimization Machine",
@@ -5073,5 +5075,5 @@
    "ppl": []
   }
  },
- "updated": "2026-11-27T21:57:32+00:00"
+ "updated": "2026-11-30T09:55:03+00:00"
 }

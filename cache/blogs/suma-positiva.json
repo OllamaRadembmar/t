@@ -1798,7 +1798,9 @@
    "words": 1422,
    "paid": false,
    "slug": "rolyestrategia",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/navegando2023": {
    "t": "#145 Navegando la tormenta de 2023",
@@ -1809,7 +1811,9 @@
    "words": 1616,
    "paid": false,
    "slug": "navegando2023",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/nuncaadopteszombie": {
    "t": "#144 Nunca adoptes a un zombie",
@@ -1820,7 +1824,9 @@
    "words": 2226,
    "paid": false,
    "slug": "nuncaadopteszombie",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/entrenamientofuerza": {
    "t": "#143 Entrenamiento de fuerza",
@@ -1831,7 +1837,9 @@
    "words": 3409,
    "paid": false,
    "slug": "entrenamientofuerza",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/exitomito": {
    "t": "#142 El éxito es un mito",
@@ -1842,7 +1850,9 @@
    "words": 1433,
    "paid": false,
    "slug": "exitomito",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/aprenderainvertir": {
    "t": "#141 A invertir se aprende invirtiendo",
@@ -1853,7 +1863,9 @@
    "words": 4181,
    "paid": false,
    "slug": "aprenderainvertir",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/nuevoorden": {
    "t": "#140 Nuevo Orden Mundial",
@@ -1864,7 +1876,9 @@
    "words": 1894,
    "paid": false,
    "slug": "nuevoorden",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/mentalidadfundador": {
    "t": "#139 Mentalidad de Fundador",
@@ -1875,7 +1889,9 @@
    "words": 1474,
    "paid": false,
    "slug": "mentalidadfundador",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/incentivosycultura": {
    "t": "#138 Incentivos y Crecimiento",
@@ -1886,7 +1902,9 @@
    "words": 1992,
    "paid": false,
    "slug": "incentivosycultura",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/cambioclimatico": {
    "t": "#137 De 51 🔥 a 0 🌳",
@@ -1897,7 +1915,9 @@
    "words": 3583,
    "paid": false,
    "slug": "cambioclimatico",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/energia": {
    "t": "#136 Cómo funciona el mundo: Energía",
@@ -1908,7 +1928,9 @@
    "words": 3775,
    "paid": false,
    "slug": "energia",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/momtest": {
    "t": "#135 Que no te engañe ni tu madre",
@@ -1919,7 +1941,9 @@
    "words": 3086,
    "paid": false,
    "slug": "momtest",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/diseno": {
    "t": "#134 Diseño: ¿cosmética o estrategia?",
@@ -1930,7 +1954,9 @@
    "words": 1550,
    "paid": false,
    "slug": "diseno",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/decatloncentenarios": {
    "t": "#133 El Decatlón de los Centenarios",
@@ -1941,7 +1967,9 @@
    "words": 1257,
    "paid": false,
    "slug": "decatloncentenarios",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/iagenerativa": {
    "t": "#132 El cambio de paradigma de las inteligencias artificiales generativas",
@@ -1952,7 +1980,9 @@
    "words": 3166,
    "paid": false,
    "slug": "iagenerativa",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/cortar-lena": {
    "t": "#131 Cortar leña, llevar agua",
@@ -1963,7 +1993,9 @@
    "words": 2273,
    "paid": false,
    "slug": "cortar-lena",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/fin2122": {
    "t": "#130 Fin de temporada. Mejores momentos.",
@@ -1974,7 +2006,11 @@
    "words": 3518,
    "paid": false,
    "slug": "fin2122",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": [
+    "recuenco"
+   ]
   },
   "https://www.sumapositiva.com/p/42lecciones": {
    "t": "#129 42 años, 42 lecciones",
@@ -1985,7 +2021,9 @@
    "words": 1295,
    "paid": false,
    "slug": "42lecciones",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/fabricaproducto": {
    "t": "#128 La fábrica es el producto",
@@ -1996,7 +2034,9 @@
    "words": 1360,
    "paid": false,
    "slug": "fabricaproducto",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/cultura-internet": {
    "t": "#127 Cultura de Internet",
@@ -2007,7 +2047,11 @@
    "words": 1284,
    "paid": false,
    "slug": "cultura-internet",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": [
+    "dixit"
+   ]
   },
   "https://www.sumapositiva.com/p/curva-glucosa": {
    "t": "#126 Aplana la curva (de la glucosa)",
@@ -2018,7 +2062,9 @@
    "words": 4138,
    "paid": false,
    "slug": "curva-glucosa",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/granreset": {
    "t": "#125 El Gran Reset",
@@ -2029,7 +2075,9 @@
    "words": 1951,
    "paid": false,
    "slug": "granreset",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/stablecoins": {
    "t": "#124 DeFi y (Cripto) Monedas Estables",
@@ -2040,7 +2088,9 @@
    "words": 1605,
    "paid": false,
    "slug": "stablecoins",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/bootstrap": {
    "t": "#123 Bootstrapping",
@@ -2051,7 +2101,9 @@
    "words": 1831,
    "paid": false,
    "slug": "bootstrap",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/cvc": {
    "t": "#122 Corporate Venture Capital (CVC)",
@@ -2062,7 +2114,9 @@
    "words": 1144,
    "paid": false,
    "slug": "cvc",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/babel": {
    "t": "#121 La Torre de Babel",
@@ -2073,7 +2127,9 @@
    "words": 2503,
    "paid": false,
    "slug": "babel",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/latam": {
    "t": "#120 La oportunidad tech en Latinoamérica",
@@ -2084,7 +2140,9 @@
    "words": 1742,
    "paid": false,
    "slug": "latam",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/behavioral": {
    "t": "#119 El fascinante mundo del behavioral",
@@ -2095,7 +2153,9 @@
    "words": 2277,
    "paid": false,
    "slug": "behavioral",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/realidadrota": {
    "t": "#118 La realidad está rota",
@@ -2106,7 +2166,9 @@
    "words": 1393,
    "paid": false,
    "slug": "realidadrota",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/guerratecnologica": {
    "t": "#117 Guerra Tecnológica",
@@ -2117,7 +2179,8 @@
    "words": 1184,
    "paid": false,
    "slug": "guerratecnologica",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/metaverso": {
    "t": "#116 Para qué sirve el metaverso",
@@ -2128,7 +2191,8 @@
    "words": 1333,
    "paid": false,
    "slug": "metaverso",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/personalidadyexito": {
    "t": "#115 Los rasgos personales del éxito",
@@ -2139,7 +2203,8 @@
    "words": 988,
    "paid": false,
    "slug": "personalidadyexito",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/donar": {
    "t": "#114 Por qué donar más y mejor",
@@ -2150,7 +2215,8 @@
    "words": 2645,
    "paid": false,
    "slug": "donar",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/consejosangels": {
    "t": "#113 Diez consejos para Business Angels",
@@ -2161,7 +2227,8 @@
    "words": 1610,
    "paid": false,
    "slug": "consejosangels",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/mentejustos2": {
    "t": "#112 La Mente de los Justos (2)",
@@ -2172,7 +2239,8 @@
    "words": 2626,
    "paid": false,
    "slug": "mentejustos2",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/mentejustos1": {
    "t": "#111 La Mente de los Justos (1)",
@@ -2183,7 +2251,8 @@
    "words": 3263,
    "paid": false,
    "slug": "mentejustos1",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/edtech": {
    "t": "#110 El Futuro de la Educación",
@@ -2194,7 +2263,8 @@
    "words": 1590,
    "paid": false,
    "slug": "edtech",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/amplifica": {
    "t": "#109 Consigue tus objetivos (2): Amplifica",
@@ -2205,7 +2275,9 @@
    "words": 1750,
    "paid": false,
    "slug": "amplifica",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/simplifica": {
    "t": "#108 Consigue tus objetivos (1): Simplifica",
@@ -2216,7 +2288,8 @@
    "words": 1242,
    "paid": false,
    "slug": "simplifica",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/juegointerior": {
    "t": "#107 El Juego Interior de Tim Gallwey",
@@ -2227,7 +2300,8 @@
    "words": 3151,
    "paid": false,
    "slug": "juegointerior",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/software20": {
    "t": "#106 Software 2.0",
@@ -2238,7 +2312,8 @@
    "words": 2026,
    "paid": false,
    "slug": "software20",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/plg": {
    "t": "#105 Product-Led Growth",
@@ -2249,7 +2324,8 @@
    "words": 1627,
    "paid": false,
    "slug": "plg",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/respira": {
    "t": "#104 El arte y la ciencia de respirar",
@@ -2260,7 +2336,8 @@
    "words": 2407,
    "paid": false,
    "slug": "respira",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/cmo": {
    "t": "#103 El responsable de marketing o CMO",
@@ -2271,7 +2348,8 @@
    "words": 8726,
    "paid": false,
    "slug": "cmo",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/brecha": {
    "t": "#102 La brecha exponencial",
@@ -2282,7 +2360,8 @@
    "words": 3154,
    "paid": false,
    "slug": "brecha",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/cpo": {
    "t": "#101 El responsable de producto o CPO",
@@ -2293,7 +2372,9 @@
    "words": 6366,
    "paid": false,
    "slug": "cpo",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/complejidad-generacion-de-demanda": {
    "t": "#100 Complejidad, generación de demanda para startups y el momento en el que se jodió el Perú",
@@ -2304,7 +2385,8 @@
    "words": 2880,
    "paid": false,
    "slug": "complejidad-generacion-de-demanda",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/cto-2": {
    "t": "#99 El CTO: El Arquitecto (2)",
@@ -2315,7 +2397,8 @@
    "words": 5318,
    "paid": false,
    "slug": "cto-2",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/cto-1": {
    "t": "#98 El CTO: el Arquitecto (1)",
@@ -2326,7 +2409,8 @@
    "words": 4017,
    "paid": false,
    "slug": "cto-1",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/sueno": {
    "t": "#97 Duerme más y mejor",
@@ -2337,7 +2421,8 @@
    "words": 3359,
    "paid": false,
    "slug": "sueno",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/cfo": {
    "t": "#96 El CFO: el cartógrafo",
@@ -2348,7 +2433,8 @@
    "words": 2960,
    "paid": false,
    "slug": "cfo",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/fin-estados-nacion": {
    "t": "#95 El Fin de los Estados-Nación",
@@ -2359,7 +2445,8 @@
    "words": 5424,
    "paid": false,
    "slug": "fin-estados-nacion",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/coo": {
    "t": "#94 El COO: el complemento al equipo fundador",
@@ -2370,7 +2457,8 @@
    "words": 2994,
    "paid": false,
    "slug": "coo",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/resetpractico": {
    "t": "#93 Operación Reset (2): Consejos prácticos",
@@ -2381,7 +2469,8 @@
    "words": 2119,
    "paid": false,
    "slug": "resetpractico",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/reset": {
    "t": "#92 Operación Reset",
@@ -2392,7 +2481,9 @@
    "words": 2411,
    "paid": false,
    "slug": "reset",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.sumapositiva.com/p/flechahistoria": {
    "t": "#91 La flecha de la historia",
@@ -2403,7 +2494,8 @@
    "words": 3145,
    "paid": false,
    "slug": "flechahistoria",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/tokens": {
    "t": "#90 Criptoeconomía (3): Tokens",
@@ -2414,7 +2506,8 @@
    "words": 1430,
    "paid": false,
    "slug": "tokens",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/ethereum": {
    "t": "#89 Criptoeconomía (2): Ethereum",
@@ -2425,7 +2518,8 @@
    "words": 2740,
    "paid": false,
    "slug": "ethereum",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/saludmental": {
    "t": "#88 Sobre emprendedores y salud mental",
@@ -2436,7 +2530,8 @@
    "words": 3507,
    "paid": false,
    "slug": "saludmental",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/bitcoin": {
    "t": "#87 Criptoeconomía (1): Bitcoin",
@@ -2447,7 +2542,8 @@
    "words": 2797,
    "paid": false,
    "slug": "bitcoin",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.sumapositiva.com/p/eticacrispr": {
    "t": "#86 Padres, médicos, ciudadanos, dioses",
@@ -3407,5 +3503,5 @@
    "api": true
   }
  },
- "updated": "2026-11-30T09:40:54+00:00"
+ "updated": "2026-11-30T09:55:45+00:00"
 }

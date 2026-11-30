@@ -1183,7 +1183,20 @@
    "api": true,
    "hasbody": true,
    "ppl": []
+  },
+  "https://letters.thedankoe.com/p/bonus-the-one-person-business-starter": {
+   "t": "Bonus: The One-Person Business Starter Pack",
+   "url": "https://letters.thedankoe.com/p/bonus-the-one-person-business-starter",
+   "sub": "Let’s spice black friday up a bit",
+   "date": "2026-11-29",
+   "cover": "https://substack-post-media.s3.amazonaws.com/public/images/8cec8aac-4dbb-4788-8a82-d59141fe05fb_1920x1080.jpeg",
+   "words": 672,
+   "paid": false,
+   "slug": "bonus-the-one-person-business-starter",
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   }
  },
- "updated": "2026-11-27T21:57:32+00:00"
+ "updated": "2026-11-30T09:55:02+00:00"
 }

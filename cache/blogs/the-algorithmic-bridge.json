@@ -3216,7 +3216,9 @@
    "words": 2105,
    "paid": false,
    "slug": "how-meta-plans-to-crank-the-dopamine",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/the-algorithmic-bridge-in-2024": {
    "t": "The Algorithmic Bridge in 2024",
@@ -3227,7 +3229,8 @@
    "words": 1958,
    "paid": false,
    "slug": "the-algorithmic-bridge-in-2024",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/physics-professors-are-using-ai-models": {
    "t": "Physics Professors Are Using AI Models as Physics Tutors",
@@ -3238,7 +3241,8 @@
    "words": 752,
    "paid": false,
    "slug": "physics-professors-are-using-ai-models",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/20-predictions-for-ai-in-2025": {
    "t": "20 Predictions For AI in 2025",
@@ -3271,7 +3275,8 @@
    "words": 1764,
    "paid": false,
    "slug": "openai-o3-model-is-a-message-from",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/ai-blogger-declares-ai-will-take": {
    "t": "AI Blogger Declares AI Will Take Every Job Except Blogging (About AI)",
@@ -3282,7 +3287,9 @@
    "words": 559,
    "paid": false,
    "slug": "ai-blogger-declares-ai-will-take",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/you-must-see-how-far-ai-video-has": {
    "t": "You Must See How Far AI Video Has Come",
@@ -3293,7 +3300,8 @@
    "words": 1977,
    "paid": false,
    "slug": "you-must-see-how-far-ai-video-has",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/weekly-top-picks-92": {
    "t": "Weekly Top Picks #92",
@@ -3392,7 +3400,9 @@
    "words": 665,
    "paid": false,
    "slug": "christmas-special-20-off-forever",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/the-definitive-handbook-for-spotting": {
    "t": "The Definitive Handbook For Spotting AI Art",
@@ -3425,7 +3435,8 @@
    "words": 796,
    "paid": false,
    "slug": "report-openai-spends-millions-a-year",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/ai-will-bloom-when-the-grifters-leave": {
    "t": "AI Will Bloom When the Grifters Leave",
@@ -3469,7 +3480,9 @@
    "words": 1450,
    "paid": false,
    "slug": "gpts-are-maxed-out",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/weekly-top-picks-87": {
    "t": "Weekly Top Picks #87",
@@ -3502,7 +3515,9 @@
    "words": 1433,
    "paid": false,
    "slug": "what-comes-after-generative-ai-d03",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/weekly-top-picks-86": {
    "t": "Weekly Top Picks #86",
@@ -3524,7 +3539,8 @@
    "words": 1575,
    "paid": false,
    "slug": "you-cant-tech-away-loneliness",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-comes-after-generative-ai": {
    "t": "You Guys Didn't Need to Sell AI So Hard",
@@ -3535,7 +3551,9 @@
    "words": 1349,
    "paid": false,
    "slug": "what-comes-after-generative-ai",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/weekly-top-picks-85": {
    "t": "Weekly Top Picks #85",
@@ -3568,7 +3586,8 @@
    "words": 1115,
    "paid": false,
    "slug": "openai-o1-10-implications-for-the",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/weekly-top-picks-84": {
    "t": "Weekly Top Picks #84",
@@ -3590,7 +3609,8 @@
    "words": 1133,
    "paid": false,
    "slug": "follow-the-quiet-voices-to-find-ais",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/zucks-new-glasses-are-a-fashionable": {
    "t": "Zuck's New Glasses Are a Fashionable Privacy Nightmare",
@@ -3601,7 +3621,8 @@
    "words": 1710,
    "paid": false,
    "slug": "zucks-new-glasses-are-a-fashionable",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/weekly-top-picks-83": {
    "t": "Weekly Top Picks #83",
@@ -3623,7 +3644,9 @@
    "words": 3712,
    "paid": false,
    "slug": "5-reasons-why-i-left-the-ai-industry",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/30-things-ive-learned-about-ai": {
    "t": "30 Things I've Learned About AI",
@@ -3634,7 +3657,9 @@
    "words": 654,
    "paid": false,
    "slug": "30-things-ive-learned-about-ai",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/weekly-top-picks-82": {
    "t": "Weekly Top Picks #82",
@@ -3656,7 +3681,8 @@
    "words": 2463,
    "paid": false,
    "slug": "openais-original-sin",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/dont-innovate-my-hurdles-away": {
    "t": "Don't Innovate My Hurdles Away",
@@ -3667,7 +3693,9 @@
    "words": 2271,
    "paid": false,
    "slug": "dont-innovate-my-hurdles-away",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/tech-money-and-people": {
    "t": "Tech, Money, and People",
@@ -3700,7 +3728,8 @@
    "words": 1280,
    "paid": false,
    "slug": "ai-can-now-make-surprisingly-good",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/the-ai-rich-and-the-ai-poor": {
    "t": "The AI-Rich and the AI-Poor",
@@ -3799,7 +3828,9 @@
    "words": 1933,
    "paid": false,
    "slug": "the-controversial-sb-1047-ai-bill",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/the-ai-theory-of-everything": {
    "t": "The AI Theory of Everything",
@@ -3832,7 +3863,8 @@
    "words": 1661,
    "paid": false,
    "slug": "no-place-left-unplugged",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/dont-let-them-steal-your-election": {
    "t": "Don't Let Them Steal Your Election",
@@ -3843,7 +3875,9 @@
    "words": 1790,
    "paid": false,
    "slug": "dont-let-them-steal-your-election",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/ais-hidden-unpayable-intellectual": {
    "t": "AI's Hidden Unpayable Intellectual Debt",
@@ -3865,7 +3899,8 @@
    "words": 1216,
    "paid": false,
    "slug": "generative-ai-is-not-a-magic-wand",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/you-guys-have-no-idea-just-how-much": {
    "t": "You Guys Have No Idea Just How Much People Hate Generative AI",
@@ -3876,7 +3911,8 @@
    "words": 1167,
    "paid": false,
    "slug": "you-guys-have-no-idea-just-how-much",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/human-superhuman-ultrahuman": {
    "t": "Human → Superhuman → Ultrahuman",
@@ -3887,7 +3923,9 @@
    "words": 1315,
    "paid": false,
    "slug": "human-superhuman-ultrahuman",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/the-grim-reason-openai-withheld-the": {
    "t": "The Grim Reason OpenAI Withheld the New ChatGPT Version: Bespoke Pornography",
@@ -3909,7 +3947,8 @@
    "words": 13777,
    "paid": false,
    "slug": "gpt-5-everything-you-need-to-know-10a",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/googles-math-system-is-the-most-important": {
    "t": "Google's Math System is the Most Important AI News This Year",
@@ -3964,7 +4003,9 @@
    "words": 1281,
    "paid": false,
    "slug": "human-labor-built-our-world-now-ais",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/science-says-ai-isnt-as-smart-as": {
    "t": "Science Says AI Isn't as Smart as You (Think)",
@@ -3997,7 +4038,8 @@
    "words": 1075,
    "paid": false,
    "slug": "no-one-knows-how-ai-works",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/teenagers-incur-unpayable-emotional": {
    "t": "Teenagers Incur Unpayable Emotional Debt by Living at the Speed of Light",
@@ -4008,7 +4050,9 @@
    "words": 1105,
    "paid": false,
    "slug": "teenagers-incur-unpayable-emotional",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/pro-ai-people-and-anti-ai-people": {
    "t": "Pro-AI People and Anti-AI People Are Good People",
@@ -4019,7 +4063,8 @@
    "words": 1214,
    "paid": false,
    "slug": "pro-ai-people-and-anti-ai-people",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/phds-fail-this-5th-grade-riddle-can": {
    "t": "PhDs Fail This 5th-Grade Riddle! Can You Solve It?",
@@ -4052,7 +4097,9 @@
    "words": 1667,
    "paid": false,
    "slug": "ai-firms-sold-their-souls-to-steal",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/heres-why-ai-isnt-worth-my-20month": {
    "t": "Here's Why AI Isn't Worth My $20/Month",
@@ -4074,7 +4121,8 @@
    "words": 1116,
    "paid": false,
    "slug": "girlfriends-inc",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/two-years-of-the-algorithmic-bridge": {
    "t": "Two Years of The Algorithmic Bridge",
@@ -4085,7 +4133,9 @@
    "words": 1474,
    "paid": false,
    "slug": "two-years-of-the-algorithmic-bridge",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/youre-not-tired-of-artificial-intelligence": {
    "t": "You're Not Tired of Artificial Intelligence, You're Tired of AI",
@@ -4118,7 +4168,8 @@
    "words": 246,
    "paid": false,
    "slug": "esclavo-de-tu-amor",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/10-controversial-things-i-believe-da1": {
    "t": "10 Controversial Things I Believe About AI That I Shouldn't Say Out Loud",
@@ -4129,7 +4180,8 @@
    "words": 994,
    "paid": false,
    "slug": "10-controversial-things-i-believe-da1",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/the-openai-apple-deal-is-a-hint-of": {
    "t": "The OpenAI-Apple Deal Is a Hint of Something Bigger... For Microsoft",
@@ -4184,7 +4236,9 @@
    "words": 868,
    "paid": false,
    "slug": "treat-ai-news-like-a-river-not-a",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/weekly-top-picks-74": {
    "t": "Weekly Top Picks #74",
@@ -4206,7 +4260,8 @@
    "words": 4981,
    "paid": false,
    "slug": "the-internet-that-friend-i-used-to",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/openai-gpt-4o-the-new-best-ai-model": {
    "t": "OpenAI GPT-4o: The New Best AI Model in the World. Like in the Movies. For Free",
@@ -4217,7 +4272,9 @@
    "words": 1282,
    "paid": false,
    "slug": "openai-gpt-4o-the-new-best-ai-model",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/weekly-top-picks-73": {
    "t": "Weekly Top Picks #73",
@@ -4239,7 +4296,8 @@
    "words": 1709,
    "paid": false,
    "slug": "apples-also-rot",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/openai-rules-the-changes-but-meta": {
    "t": "OpenAI Rules the Changes But Meta Changes the Rules",
@@ -4250,7 +4308,9 @@
    "words": 1875,
    "paid": false,
    "slug": "openai-rules-the-changes-but-meta",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/weekly-top-picks-72": {
    "t": "Weekly Top Picks #72",
@@ -4272,7 +4332,9 @@
    "words": 29,
    "paid": false,
    "slug": "spending-a-few-days-off-healing-in",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/gpt-5-everything-you-need-to-know": {
    "t": "GPT-5: Everything You Need to Know",
@@ -4360,7 +4422,8 @@
    "words": 1417,
    "paid": false,
    "slug": "i-must-split-in-two",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/the-state-of-generative-ai-2024": {
    "t": "The State of Generative AI, 2024",
@@ -4371,7 +4434,9 @@
    "words": 1823,
    "paid": false,
    "slug": "the-state-of-generative-ai-2024",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/weekly-top-picks-69": {
    "t": "Weekly Top Picks #69",
@@ -4426,7 +4491,8 @@
    "words": 582,
    "paid": false,
    "slug": "my-solid-plan-to-thrive-as-a-writer",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/coding-is-useful-but-wont-pay-the": {
    "t": "Coding Is Useful But Won't Pay the Bills of Junior Developers Anymore",
@@ -4459,7 +4525,8 @@
    "words": 613,
    "paid": false,
    "slug": "science-fiction-authors-fear-their",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/the-most-important-skill-in-the-21st-03d": {
    "t": "The Most Important Skill in the 21st Century",
@@ -4470,7 +4537,8 @@
    "words": 1417,
    "paid": false,
    "slug": "the-most-important-skill-in-the-21st-03d",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/weekly-top-picks-66": {
    "t": "Weekly Top Picks #66",
@@ -4514,7 +4582,9 @@
    "words": 1487,
    "paid": false,
    "slug": "my-kids-will-fancy-generative-ai",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/weekly-top-picks-65": {
    "t": "Weekly Top Picks #65",
@@ -4558,7 +4628,8 @@
    "words": 1443,
    "paid": false,
    "slug": "open-letter-substack-needs-an-ai",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/weekly-top-picks-64": {
    "t": "Weekly Top Picks #64",
@@ -4580,7 +4651,9 @@
    "words": 998,
    "paid": false,
    "slug": "google-gemini-anti-whiteness-disaster",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/openai-sora-you-cant-believe-your": {
    "t": "OpenAI Sora: You Can't Believe Your Eyes Anymore",
@@ -4591,7 +4664,9 @@
    "words": 1908,
    "paid": false,
    "slug": "openai-sora-you-cant-believe-your",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/all-you-need-to-know-about-google": {
    "t": "All You Need to Know About Google Gemini 1.5 (Hint: It's More Important Than Sora)",
@@ -4624,7 +4699,8 @@
    "words": 1416,
    "paid": false,
    "slug": "openai-sora-one-step-away-from-the",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/a-starry-escape-an-attempt-at-science": {
    "t": "A Starry Escape (an Attempt at Science Fiction)",
@@ -4635,7 +4711,9 @@
    "words": 1306,
    "paid": false,
    "slug": "a-starry-escape-an-attempt-at-science",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/5-reasons-for-altmans-bold-7-trillion": {
    "t": "5 Reasons For Altman's Bold $7 Trillion Bet",
@@ -4679,7 +4757,8 @@
    "words": 1616,
    "paid": false,
    "slug": "how-good-is-google-gemini-advanced",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/how-apple-won-generative-ai-17-years": {
    "t": "How Apple Won Generative AI 17 Years Ago",
@@ -4701,7 +4780,9 @@
    "words": 1310,
    "paid": false,
    "slug": "generative-ai-bullshit-as-a-service",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/weekly-top-picks-61": {
    "t": "Weekly Top Picks #61",
@@ -4723,7 +4804,8 @@
    "words": 751,
    "paid": false,
    "slug": "the-10-who-move-the-world",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/you-are-not-late-to-artificial-intelligence": {
    "t": "You Are Not Late to Artificial Intelligence",
@@ -4734,7 +4816,8 @@
    "words": 658,
    "paid": false,
    "slug": "you-are-not-late-to-artificial-intelligence",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/google-is-about-to-overtake-openai": {
    "t": "Google Is About to Overtake OpenAI",
@@ -4756,7 +4839,8 @@
    "words": 1007,
    "paid": false,
    "slug": "sam-altman-says-gpt-5-will-be-okay",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/weekly-top-picks-60": {
    "t": "Weekly Top Picks #60",
@@ -4800,7 +4884,9 @@
    "words": 1678,
    "paid": false,
    "slug": "clues-say-generative-ais-future-will",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/ai-writing-is-a-race-to-the-bottom": {
    "t": "AI Writing Is a Race to the Bottom",
@@ -4833,7 +4919,9 @@
    "words": 2076,
    "paid": false,
    "slug": "openai-gpt-store-is-not-the-end-of",
-   "api": true
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   },
   "https://www.thealgorithmicbridge.com/p/what-happened-to-ai-ethics": {
    "t": "What Happened to AI Ethics?",
@@ -7256,5 +7344,5 @@
    "api": true
   }
  },
- "updated": "2026-11-30T09:47:23+00:00"
+ "updated": "2026-11-30T09:56:56+00:00"
 }

@@ -1,5 +1,6 @@
 {
  "order": [
+  "mZrez1JN3KE",
   "nNbT0_otius",
   "rj2LO1bV_9k",
   "A8eltZXpxhA",
@@ -1669,37 +1670,37 @@
   "rj2LO1bV_9k": {
    "t": "Hoy tenemos menos libertad de enseñanza que hace 150 años: coloquio sobre educación y literatura",
    "d": 3629,
-   "v": 20941,
+   "v": 23789,
    "date": "2026-11-25"
   },
   "A8eltZXpxhA": {
    "t": "Calvo Poyato, El imperio en la tormenta: Felipe II, Inglaterra y la historia como campo de batalla",
    "d": 2955,
-   "v": 23708,
+   "v": 25871,
    "date": "2026-11-23"
   },
   "wkkw6uQcNm0": {
    "t": "Una ficción que coloniza tu mente puede somatizar tu cuerpo: Literatura y trastornos de personalidad",
    "d": 4293,
-   "v": 40555,
+   "v": 42933,
    "date": "2026-11-20"
   },
   "f0yzMQLQckA": {
    "t": "Nada puede legitimar en nombre de la democracia la privación de libertad por razones excepcionales",
    "d": 4744,
-   "v": 22375,
+   "v": 23285,
    "date": "2026-11-18"
   },
   "wjuhrpb_-5U": {
    "t": "Divorcio entre universidad y empresa: Así se arruina hoy el futuro de los más jóvenes, ojo con esto",
    "d": 2327,
-   "v": 62919,
+   "v": 65123,
    "date": "2026-11-16"
   },
   "M3HyeTpQPfY": {
    "t": "Leemos el Quijote (I, 16): Don Quijote acosa a Maritornes en la venta que imagina ser castillo",
    "d": 1170,
-   "v": 7238,
+   "v": 7384,
    "date": "2026-11-15"
   },
   "rC5pXh1aIl4": {
@@ -1711,7 +1712,7 @@
   "wfbOlrtLI_I": {
    "t": "¿Cómo conocer la verdad política en un mundo controlado por apariencias y mentiras? La vida es sueño",
    "d": 4476,
-   "v": 40000,
+   "v": 41000,
    "date": null
   },
   "SZ2rwTm0gbU": {
@@ -1729,19 +1730,19 @@
   "72XO0ZwkLRA": {
    "t": "Ya disponible el Quijote de Cervantes con introducción de Jesús G Maestro: presentación y coloquio",
    "d": 4915,
-   "v": 63000,
+   "v": 64000,
    "date": null
   },
   "lAti-nqfwxI": {
    "t": "¿Qué tiene Cervantes que no tiene Pérez Reverte? La ficción de los clásicos gusta más a los +jóvenes",
    "d": 2824,
-   "v": 118000,
+   "v": 120000,
    "date": null
   },
   "FPew_mfTJpU": {
    "t": "Leemos el Quijote (I, 15): La aventura de los yangüeses y el efecto del bálsamo de Fierabrás",
    "d": 1126,
-   "v": 8700,
+   "v": 8800,
    "date": null
   },
   "WRaFRraqlDc": {
@@ -1813,7 +1814,7 @@
   "AbVki3JB5h4": {
    "t": "¿Tienes amigos o enemigos en el trabajo? Cómo sobrevivir a las relaciones laborales y a la traición",
    "d": 4116,
-   "v": 81000,
+   "v": 82000,
    "date": null
   },
   "RMZK2777Kmo": {
@@ -1885,13 +1886,13 @@
   "hLy-SfH-IOs": {
    "t": "Por qué los católicos no se han equivocado de Dios. Una literatura en defensa de la libertad",
    "d": 4170,
-   "v": 126000,
+   "v": 127000,
    "date": null
   },
   "h5mui2kQ2YM": {
    "t": "Esto es lo que oculta don Quijote a los lectores de Cervantes desde el capítulo 1 de la novela",
    "d": 3182,
-   "v": 56000,
+   "v": 57000,
    "date": null
   },
   "rSl90j_mevU": {
@@ -1981,7 +1982,7 @@
   "PdkL_OH6blA": {
    "t": "Te leemos el Quijote (I, 11): Escena bucólica y poesía cantada. Música y literatura en Cervantes",
    "d": 406,
-   "v": 3200,
+   "v": 3300,
    "date": null
   },
   "Mg0CFQYEybQ": {
@@ -2059,7 +2060,7 @@
   "ckDvw1S3tEE": {
    "t": "Te leemos el Quijote: así termina la aventura del gallardo vizcaíno. La ilusión de la victoria",
    "d": 422,
-   "v": 3700,
+   "v": 3800,
    "date": null
   },
   "uvx3kAB82fM": {
@@ -2077,7 +2078,7 @@
   "mEefLdSWe3c": {
    "t": "Avance de la entrevista a Jesús G. Maestro en las Jornadas Universitarias de los Pirineos 2026",
    "d": 1967,
-   "v": 7600,
+   "v": 7700,
    "date": null
   },
   "HNj3yuLkQLY": {
@@ -2131,7 +2132,7 @@
   "JOSJ6S6oBXQ": {
    "t": "Don Quijote, contra los molinos de viento: así te lee el Quijote Jesús G. Maestro en esta edición",
    "d": 404,
-   "v": 7000,
+   "v": 7100,
    "date": null
   },
   "XIa7CCJa0vM": {
@@ -11647,8 +11648,14 @@
   "nNbT0_otius": {
    "t": "Rafael Caunedo y Jesús G. Maestro: entrevista y coloquio sobre Cervantes y el Quijote",
    "d": 4448,
-   "v": 5372,
+   "v": 13117,
    "date": "2026-11-27"
+  },
+  "mZrez1JN3KE": {
+   "t": "Leemos el Quijote (I, 17): El bálsamo Fierabrás y el manteo de Sancho en la venta que DQ no paga",
+   "d": 1256,
+   "v": 4874,
+   "date": "2026-11-28"
   }
  },
  "meta": {
@@ -11656,5 +11663,5 @@
   "subs": null,
   "url": "https://www.youtube.com/channel/UCfWWjBMY6zpvvU6wAe5j_Eg"
  },
- "updated": "2026-11-27T21:56:06+00:00"
+ "updated": "2026-11-30T09:53:31+00:00"
 }

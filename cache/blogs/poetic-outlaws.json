@@ -160,7 +160,9 @@
    "slug": "the-strange-wisdom-of-sitting-among",
    "api": true,
    "hasbody": true,
-   "ppl": []
+   "ppl": [
+    "heidegger"
+   ]
   },
   "https://poeticoutlaws.substack.com/p/poetry-is-knowledge": {
    "t": "Poetry is Knowledge",
@@ -12058,7 +12060,22 @@
    "ppl": [
     "poetic-outlaws"
    ]
+  },
+  "https://poeticoutlaws.substack.com/p/down-and-out-17-gritty-novels-from": {
+   "t": "Down and Out: 17 Gritty Novels from the Ragged Edges of Civilization",
+   "url": "https://poeticoutlaws.substack.com/p/down-and-out-17-gritty-novels-from",
+   "sub": "The Literature of Drifters, Drunks, Misfits, and the Savage Art of Surviving",
+   "date": "2026-11-29",
+   "cover": "https://substackcdn.com/image/fetch/$s_!DRE-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc168a7ac-8f44-44e4-b7cb-d4832fdc88f3_1536x2048.png",
+   "words": 1651,
+   "paid": true,
+   "slug": "down-and-out-17-gritty-novels-from",
+   "api": true,
+   "hasbody": true,
+   "ppl": [
+    "poetic-outlaws"
+   ]
   }
  },
- "updated": "2026-11-27T21:57:35+00:00"
+ "updated": "2026-11-30T09:55:08+00:00"
 }
