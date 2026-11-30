@@ -4932,7 +4932,8 @@
    "words": 1400,
    "paid": false,
    "slug": "what-happened-to-ai-ethics",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/weekly-top-picks-57": {
    "t": "Weekly Top Picks #57",
@@ -4965,7 +4966,8 @@
    "words": 2557,
    "paid": false,
    "slug": "the-nyt-vs-openai-is-not-just-a-legal",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/happy-new-year": {
    "t": "Happy New Year!",
@@ -4976,7 +4978,8 @@
    "words": 261,
    "paid": false,
    "slug": "happy-new-year",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/you-are-killing-your-greatest-ideas": {
    "t": "You Are Killing Your Greatest Ideas",
@@ -4998,7 +5001,8 @@
    "words": 3002,
    "paid": false,
    "slug": "the-algorithmic-bridge-2023-in-60",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/god-is-dead-so-they-are-building": {
    "t": "God Is Dead So They Are Building a New One",
@@ -5064,7 +5068,8 @@
    "words": 3463,
    "paid": false,
    "slug": "how-to-survive-as-a-human-creator",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/weekly-top-picks-55": {
    "t": "Weekly Top Picks #55",
@@ -5086,7 +5091,8 @@
    "words": 1564,
    "paid": false,
    "slug": "why-are-people-bashing-gemini-if",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/the-best-ai-model-in-the-world-google": {
    "t": "The Best AI Model in the World: Google DeepMind's Gemini Has Surpassed GPT-4",
@@ -5097,7 +5103,8 @@
    "words": 2348,
    "paid": false,
    "slug": "the-best-ai-model-in-the-world-google",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/weekly-top-picks-54": {
    "t": "Weekly Top Picks #54",
@@ -5119,7 +5126,8 @@
    "words": 258,
    "paid": false,
    "slug": "premium-ama-1000-paid-subscribers",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/one-year-of-chatgpt-these-six-tendencies-c74": {
    "t": "One Year of ChatGPT: These Six Tendencies Have Been Quietly Shaping the Future of AI (PART 2)",
@@ -5152,7 +5160,8 @@
    "words": 2445,
    "paid": false,
    "slug": "what-youre-feeling-is-shiny-object",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/weekly-top-picks-53": {
    "t": "Weekly Top Picks #53",
@@ -5185,7 +5194,8 @@
    "words": 3045,
    "paid": false,
    "slug": "making-sense-of-openai-sam-altman",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/three-interesting-predictions-on": {
    "t": "Three Interesting Predictions on How the OpenAI Crisis Will Impact the Future of AI",
@@ -5218,7 +5228,8 @@
    "words": 1317,
    "paid": false,
    "slug": "this-subtle-but-fundamental-conflict",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/why-openai-fired-sam-altman-and-what": {
    "t": "Why OpenAI Fired Sam Altman — And What Happens Next in the AI World",
@@ -5229,7 +5240,8 @@
    "words": 1414,
    "paid": false,
    "slug": "why-openai-fired-sam-altman-and-what",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/while-ai-companies-promise-heaven": {
    "t": "While AI Companies Promise Heaven, Underage Workers Are Training Their Models",
@@ -5240,7 +5252,8 @@
    "words": 944,
    "paid": false,
    "slug": "while-ai-companies-promise-heaven",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/heres-why-we-are-living-during-the": {
    "t": "Here's Why We Are Living During the Most Beautifully Balanced Era for Humans and AIs",
@@ -5284,7 +5297,8 @@
    "words": 1047,
    "paid": false,
    "slug": "heres-why-people-will-never-care",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/sam-altmans-hidden-message-at-openai": {
    "t": "Sam Altman's Hidden Message at OpenAI DevDay Keynote",
@@ -5317,7 +5331,8 @@
    "words": 1416,
    "paid": false,
    "slug": "fear-wins",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/do-you-want-artificial-general-intelligence": {
    "t": "Do You Want Artificial General Intelligence?",
@@ -5361,7 +5376,8 @@
    "words": 1382,
    "paid": false,
    "slug": "the-most-important-skill-in-the-21st",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/weekly-top-picks-49": {
    "t": "Weekly Top Picks #49",
@@ -5394,7 +5410,8 @@
    "words": 1663,
    "paid": false,
    "slug": "appendix-to-the-techno-optimist-manifesto",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/weekly-top-picks-48": {
    "t": "Weekly Top Picks #48",
@@ -5471,7 +5488,8 @@
    "words": 1701,
    "paid": false,
    "slug": "agi-has-been-achieved-internally",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/perhaps-ai-is-modern-alchemy-and": {
    "t": "Perhaps AI Is Modern Alchemy. And That’s Not a Bad Thing",
@@ -5482,7 +5500,8 @@
    "words": 2186,
    "paid": false,
    "slug": "perhaps-ai-is-modern-alchemy-and",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/weekly-top-picks-45": {
    "t": "Weekly Top Picks #45",
@@ -5515,7 +5534,8 @@
    "words": 667,
    "paid": false,
    "slug": "openai-has-just-killed-prompt-engineering",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/weekly-top-picks-44": {
    "t": "Weekly Top Picks #44",
@@ -5537,7 +5557,8 @@
    "words": 1494,
    "paid": false,
    "slug": "why-ai-cant-make-human-creativity",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/the-full-weight-of-the-law-looms": {
    "t": "The Full Weight of the Law Looms Over OpenAI",
@@ -5570,7 +5591,8 @@
    "words": 1401,
    "paid": false,
    "slug": "what-no-one-outside-openai-can-really",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/chatgpts-remarkable-success-raised": {
    "t": "ChatGPT's Remarkable Success Raised the Bar Too High for Everyone—Even OpenAI Itself",
@@ -5614,7 +5636,8 @@
    "words": 1590,
    "paid": false,
    "slug": "chatgpt-would-vote-democrat-new-study",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/weekly-top-picks-41": {
    "t": "Weekly Top Picks #41",
@@ -5702,7 +5725,8 @@
    "words": 1256,
    "paid": false,
    "slug": "chatgpt-is-the-perfect-creative-machineexcept",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/3-powerful-strategies-other-than": {
    "t": "3 Powerful Strategies (Other Than AI Detectors) That Teachers Can Adopt to Adapt to Generative AI",
@@ -5713,7 +5737,8 @@
    "words": 1891,
    "paid": false,
    "slug": "3-powerful-strategies-other-than",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-you-may-have-missed-38": {
    "t": "What You May Have Missed #38",
@@ -5746,7 +5771,8 @@
    "words": 1508,
    "paid": false,
    "slug": "the-ai-generated-education-issue",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-you-may-have-missed-37": {
    "t": "What You May Have Missed #37",
@@ -5768,7 +5794,8 @@
    "words": 1437,
    "paid": false,
    "slug": "if-you-want-to-master-generative",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/how-smart-is-ai-really-or-why-xai": {
    "t": "How Smart Is AI, Really? (Or: Why xAI May Be Good News)",
@@ -5801,7 +5828,8 @@
    "words": 1176,
    "paid": false,
    "slug": "chatgpt-a-bullshit-tool-for-bullshit",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-you-may-have-missed-35": {
    "t": "What You May Have Missed #35",
@@ -5834,7 +5862,8 @@
    "words": 1228,
    "paid": false,
    "slug": "3-endings-more-poetic-than-ai-wiping",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-you-may-have-missed-34": {
    "t": "What You May Have Missed #34",
@@ -5856,7 +5885,8 @@
    "words": 1722,
    "paid": false,
    "slug": "how-the-great-ai-flood-could-kill",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/all-chatgpt-users-are-ai-psychologists": {
    "t": "All ChatGPT Users Are AI Psychologists",
@@ -5922,7 +5952,8 @@
    "words": 2734,
    "paid": false,
    "slug": "the-algorithmic-bridge-year-one",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/chatgpt-will-always-make-stuff-upwhat": {
    "t": "ChatGPT Will *Always* Make Stuff Up—What Can We Do About It?",
@@ -5955,7 +5986,8 @@
    "words": 1324,
    "paid": false,
    "slug": "a-non-cynical-reading-of-ai-risk",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-you-may-have-missed-30": {
    "t": "What You May Have Missed #30",
@@ -5988,7 +6020,8 @@
    "words": 1091,
    "paid": false,
    "slug": "open-source-ai-is-not-winningincumbents",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-you-may-have-missed-29": {
    "t": "What You May Have Missed #29",
@@ -6021,7 +6054,8 @@
    "words": 2056,
    "paid": false,
    "slug": "superintelligence-openai-says-we",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-you-may-have-missed-28": {
    "t": "What You May Have Missed #28",
@@ -6054,7 +6088,8 @@
    "words": 2432,
    "paid": false,
    "slug": "why-no-one-wants-ai-ethics-anymore",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-you-may-have-missed-27": {
    "t": "What You May Have Missed #27",
@@ -6087,7 +6122,8 @@
    "words": 2112,
    "paid": false,
    "slug": "mending-the-world",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-you-may-have-missed-26": {
    "t": "What You May Have Missed #26",
@@ -6120,7 +6156,8 @@
    "words": 1589,
    "paid": false,
    "slug": "why-i-dont-use-chatgpt-to-write",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-you-may-have-missed-25": {
    "t": "What You May Have Missed #25",
@@ -6164,7 +6201,8 @@
    "words": 435,
    "paid": false,
    "slug": "a-bull-a-rose-a-tempest",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/no-writer-is-safe-from-ai": {
    "t": "No Writer Is Safe From AI",
@@ -6186,7 +6224,8 @@
    "words": 1418,
    "paid": false,
    "slug": "chatgpt-eraser-of-the-implausible",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-you-may-have-missed-24": {
    "t": "What You May Have Missed #24",
@@ -6219,7 +6258,8 @@
    "words": 2042,
    "paid": false,
    "slug": "ai-cant-benefit-all-of-humanity",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-you-may-have-missed-23": {
    "t": "What You May Have Missed #23",
@@ -6241,7 +6281,8 @@
    "words": 1419,
    "paid": false,
    "slug": "why-the-fli-open-letter-wont-work",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/schrodingers-agi": {
    "t": "Schrödinger's AGI",
@@ -6274,7 +6315,8 @@
    "words": 1150,
    "paid": false,
    "slug": "gpt-4-the-bitterer-lesson",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/why-you-may-have-missed-22": {
    "t": "What You May Have Missed #22",
@@ -6329,7 +6371,8 @@
    "words": 1821,
    "paid": false,
    "slug": "whos-to-blame-for-ai-generated-harmusers",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/3-prompt-engineering-lessons-you": {
    "t": "3 Prompt Engineering Lessons You Must Know",
@@ -6362,7 +6405,8 @@
    "words": 1585,
    "paid": false,
    "slug": "on-the-dangers-of-overused-ai-metaphors",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/learn-to-master-prompt-engineering": {
    "t": "Learn To Master Prompt Engineering With This Singular (Triple) Framework",
@@ -6395,7 +6439,8 @@
    "words": 2405,
    "paid": false,
    "slug": "prompt-engineering-is-probably-more",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/why-bing-chat-is-the-most-important": {
    "t": "Why Bing Chat Is the Most Important Failure in AI History",
@@ -6428,7 +6473,8 @@
    "words": 2844,
    "paid": false,
    "slug": "google-vs-microsoft-part-3-a-new",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/google-vs-microsoft-googles-bard": {
    "t": "Google vs Microsoft (Part 2): Google's Bard May Prove Everyone Wrong",
@@ -6439,7 +6485,8 @@
    "words": 3893,
    "paid": false,
    "slug": "google-vs-microsoft-googles-bard",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/google-vs-microsoft-microsofts-new": {
    "t": "Google vs Microsoft (Part 1): Microsoft’s New Bing Is a Paradigm Change for Search and the Browser",
@@ -6450,7 +6497,8 @@
    "words": 5122,
    "paid": false,
    "slug": "google-vs-microsoft-microsofts-new",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/why-generative-ai-angers-artists": {
    "t": "Why Generative AI Angers Artists but Not Writers",
@@ -6461,7 +6509,8 @@
    "words": 1642,
    "paid": false,
    "slug": "why-generative-ai-angers-artists",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-you-may-have-missed-17": {
    "t": "What You May Have Missed #17",
@@ -6483,7 +6532,8 @@
    "words": 2457,
    "paid": false,
    "slug": "5-practical-applications-where-chatgpt",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-you-may-have-missed-16": {
    "t": "What You May Have Missed #16",
@@ -6516,7 +6566,8 @@
    "words": 1735,
    "paid": false,
    "slug": "ai-influencers-from-the-post-chatgpt",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-you-may-have-missed-15": {
    "t": "What You May Have Missed #15",
@@ -6549,7 +6600,8 @@
    "words": 1792,
    "paid": false,
    "slug": "gpt-4-a-viral-case-of-ai-misinformation",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-you-may-have-missed-14": {
    "t": "What You May Have Missed #14",
@@ -6560,7 +6612,8 @@
    "words": 1854,
    "paid": false,
    "slug": "what-you-may-have-missed-14",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/4-optimistic-takes-on-the-future": {
    "t": "4 Optimistic Takes on the Future of AI",
@@ -6604,7 +6657,8 @@
    "words": 2865,
    "paid": false,
    "slug": "microsoft-vs-google-will-language",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/how-ai-can-help-with-the-loneliness": {
    "t": "How AI Can Help With the Loneliness Epidemic",
@@ -6615,7 +6669,8 @@
    "words": 2360,
    "paid": false,
    "slug": "how-ai-can-help-with-the-loneliness",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/the-algorithmic-bridge-in-2022": {
    "t": "The Algorithmic Bridge in 2022",
@@ -6626,7 +6681,8 @@
    "words": 3243,
    "paid": false,
    "slug": "the-algorithmic-bridge-in-2022",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/top-7-ai-predictions-for-2023": {
    "t": "Top 7 AI Predictions for 2023",
@@ -6670,7 +6726,8 @@
    "words": 2652,
    "paid": false,
    "slug": "how-to-get-the-most-out-of-chatgpt",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-you-may-have-missed-11": {
    "t": "What You May Have Missed #11",
@@ -6714,7 +6771,8 @@
    "words": 1856,
    "paid": false,
    "slug": "chatgpt-is-the-worlds-best-chatbot",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/the-four-filters-of-ai-knowledge": {
    "t": "The Four Filters of AI Knowledge",
@@ -6725,7 +6783,8 @@
    "words": 2438,
    "paid": false,
    "slug": "the-four-filters-of-ai-knowledge",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-you-may-have-missed-10": {
    "t": "What You May Have Missed #10",
@@ -6747,7 +6806,8 @@
    "words": 1905,
    "paid": false,
    "slug": "stable-diffusion-2-is-not-what-users",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-does-an-ai-say-to-another": {
    "t": "What Does an AI Say to Another?",
@@ -7344,5 +7404,5 @@
    "api": true
   }
  },
- "updated": "2026-11-30T09:56:56+00:00"
+ "updated": "2026-11-30T16:26:50+00:00"
 }

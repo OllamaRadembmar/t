@@ -2530,7 +2530,8 @@
    "words": 700,
    "paid": false,
    "slug": "13359371_future-today-007",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13355131_future-today-006": {
    "t": "Future Today #006 - Perseverance, Afrofuturismo, Diseño de Futuros",
@@ -2541,7 +2542,8 @@
    "words": 606,
    "paid": false,
    "slug": "13355131_future-today-006",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13350307_future-today-005": {
    "t": "Future Today #005 - Space Hotel, Everyday Futures, Deepfake",
@@ -2552,7 +2554,8 @@
    "words": 726,
    "paid": false,
    "slug": "13350307_future-today-005",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/13344083_future-today-004": {
    "t": "Future Today #004 - Musk, NEOM, IA líquida",
@@ -2563,7 +2566,8 @@
    "words": 733,
    "paid": false,
    "slug": "13344083_future-today-004",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/4753848_future-today-003": {
    "t": "Future Today #003 - Space X, Protopía, DALL-E",
@@ -2574,7 +2578,8 @@
    "words": 792,
    "paid": false,
    "slug": "4753848_future-today-003",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/4743112_future-today-002": {
    "t": "Future Today #002 - Pensamiento crítico, Tendencias, CO2 digital",
@@ -2585,7 +2590,8 @@
    "words": 748,
    "paid": false,
    "slug": "4743112_future-today-002",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.futuretoday.es/p/4732976_future-today-001": {
    "t": "Future Today #001 - Biomímesis, Mundo 2030, Estupidez Artificial",
@@ -2596,8 +2602,9 @@
    "words": 572,
    "paid": false,
    "slug": "4732976_future-today-001",
-   "api": true
+   "api": true,
+   "nobody": true
   }
  },
- "updated": "2026-11-30T09:56:20+00:00"
+ "updated": "2026-11-30T16:26:23+00:00"
 }

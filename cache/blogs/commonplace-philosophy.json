@@ -3329,7 +3329,8 @@
    "words": 1119,
    "paid": false,
    "slug": "things-are-changing-around-here",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/it-is-good-to-have-friends": {
    "t": "It is good to have friends",
@@ -3362,7 +3363,8 @@
    "words": 1754,
    "paid": false,
    "slug": "what-aristotle-taught-me-this-summer",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/think-small": {
    "t": "Think Small",
@@ -3373,7 +3375,8 @@
    "words": 1269,
    "paid": false,
    "slug": "think-small",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/books-worth-your-time-vol-7": {
    "t": "Books Worth Your Time, Vol. 7",
@@ -3395,7 +3398,8 @@
    "words": 541,
    "paid": false,
    "slug": "academic-publishing-sells-out-to",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-pleasures-of-aristotle-nicomachean": {
    "t": "The Pleasures of Aristotle | Nicomachean Ethics, Book X",
@@ -3406,7 +3410,8 @@
    "words": 1220,
    "paid": false,
    "slug": "the-pleasures-of-aristotle-nicomachean",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/nanowrimo-sells-out-to-ai": {
    "t": "NaNoWriMo sells out to AI",
@@ -3428,7 +3433,8 @@
    "words": 1053,
    "paid": false,
    "slug": "thick-as-thieves-aristotles-nicomachean",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-monthly-digest-august-2024": {
    "t": "The Monthly Digest - August 2024",
@@ -3450,7 +3456,8 @@
    "words": 1111,
    "paid": false,
    "slug": "three-forms-of-friendship-nicomachean",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/exercising-self-restraint-nicomachean": {
    "t": "Exercising Self-Restraint | Nicomachean Ethics, Book VII",
@@ -3461,7 +3468,8 @@
    "words": 1065,
    "paid": false,
    "slug": "exercising-self-restraint-nicomachean",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-august-zoom-call-thoughts-and": {
    "t": "The August Zoom Call: Thoughts and Reflections",
@@ -3483,7 +3491,8 @@
    "words": 1199,
    "paid": false,
    "slug": "the-liar-paradox-a-reading-guide",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/words-i-will-stop-saying": {
    "t": "Words I Will Stop Saying",
@@ -3494,7 +3503,8 @@
    "words": 1217,
    "paid": false,
    "slug": "words-i-will-stop-saying",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-august-zoom-call-link": {
    "t": "The August Zoom Call Link",
@@ -3516,7 +3526,8 @@
    "words": 2900,
    "paid": false,
    "slug": "it-is-good-to-be-a-snob",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/picking-our-next-read-along": {
    "t": "Picking our next read-along",
@@ -3527,7 +3538,8 @@
    "words": 444,
    "paid": false,
    "slug": "picking-our-next-read-along",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/dear-prudence-nicomachean-ethics": {
    "t": "Dear Prudence | Nicomachean Ethics, Book VI",
@@ -3538,7 +3550,8 @@
    "words": 1479,
    "paid": false,
    "slug": "dear-prudence-nicomachean-ethics",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/ai-cannot-be-your-friend": {
    "t": "AI Cannot Be Your Friend",
@@ -3560,7 +3573,8 @@
    "words": 337,
    "paid": false,
    "slug": "whats-the-last-great-book-you-read",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/where-should-i-start-is-the-the-wrong": {
    "t": "'Where should I start?' is the wrong question",
@@ -3571,7 +3585,8 @@
    "words": 1210,
    "paid": false,
    "slug": "where-should-i-start-is-the-the-wrong",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/aristotle-in-the-anthropocene": {
    "t": "Aristotle in the Anthropocene",
@@ -3582,7 +3597,8 @@
    "words": 2046,
    "paid": false,
    "slug": "aristotle-in-the-anthropocene",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/justice-as-a-virtue-nicomachean-ethics": {
    "t": "Justice as a Virtue | Nicomachean Ethics, Book V",
@@ -3593,7 +3609,8 @@
    "words": 1530,
    "paid": false,
    "slug": "justice-as-a-virtue-nicomachean-ethics",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-monthly-digest-july-2024": {
    "t": "The Monthly Digest - July 2024",
@@ -3615,7 +3632,8 @@
    "words": 496,
    "paid": false,
    "slug": "embrace-the-tedium",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/on-magnificence-and-many-other-virtues": {
    "t": "On magnificence (and many other virtues) | Aristotle's Nicomachean Ethics, Book IV",
@@ -3626,7 +3644,8 @@
    "words": 1540,
    "paid": false,
    "slug": "on-magnificence-and-many-other-virtues",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/three-reluctant-cheers-for-the-internet": {
    "t": "Three (reluctant) cheers for the Internet",
@@ -3637,7 +3656,8 @@
    "words": 1616,
    "paid": false,
    "slug": "three-reluctant-cheers-for-the-internet",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-devil-in-your-pocket": {
    "t": "The devil in your pocket",
@@ -3648,7 +3668,8 @@
    "words": 621,
    "paid": false,
    "slug": "the-devil-in-your-pocket",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-july-zoom-call-highlights-and": {
    "t": "The July Zoom Call: Highlights & Reflections",
@@ -3681,7 +3702,8 @@
    "words": 2090,
    "paid": false,
    "slug": "what-does-it-mean-to-act-virtuously",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/books-worth-your-time-vol-6": {
    "t": "Books Worth Your Time, Vol. 6",
@@ -3714,7 +3736,8 @@
    "words": 138,
    "paid": false,
    "slug": "announcement-members-only-zoom-call",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/so-that-we-may-become-good-nicomachean": {
    "t": "So that we may become good | Nicomachean Ethics, Book II",
@@ -3725,7 +3748,8 @@
    "words": 1677,
    "paid": false,
    "slug": "so-that-we-may-become-good-nicomachean",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-work-of-being-human": {
    "t": "The Work of Being Human",
@@ -3758,7 +3782,8 @@
    "words": 2080,
    "paid": false,
    "slug": "happiness-is-an-acivity-nicomachean",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/reading-aristotles-nicomachean-ethics": {
    "t": "Reading Aristotle's Nicomachean Ethics — A Few More Preliminaries",
@@ -3769,7 +3794,8 @@
    "words": 729,
    "paid": false,
    "slug": "reading-aristotles-nicomachean-ethics",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/ai-wont-replace-you-unless-you-let": {
    "t": "AI won't replace you, unless you let it",
@@ -3791,7 +3817,8 @@
    "words": 1517,
    "paid": false,
    "slug": "how-to-read-aristotles-nicomachean",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-weekly-reading-list-june-30": {
    "t": "The Weekly Reading List - June 30",
@@ -3824,7 +3851,8 @@
    "words": 876,
    "paid": false,
    "slug": "it-is-good-to-be-a-failure",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/it-is-good-to-be-an-amateur": {
    "t": "It is good to be an amateur",
@@ -3835,7 +3863,8 @@
    "words": 968,
    "paid": false,
    "slug": "it-is-good-to-be-an-amateur",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-silence-we-need": {
    "t": "The Silence We Need",
@@ -3857,7 +3886,8 @@
    "words": 1375,
    "paid": false,
    "slug": "we-have-reached-the-end",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-weekly-reading-list-june-23": {
    "t": "The Weekly Reading List - June 23",
@@ -3879,7 +3909,8 @@
    "words": 976,
    "paid": false,
    "slug": "just-start-writing",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-books-we-fall-back-on": {
    "t": "The books we fall back on",
@@ -3901,7 +3932,8 @@
    "words": 1086,
    "paid": false,
    "slug": "i-think-i-need-another-reading-project",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/marcus-aurelius-9-rules-for-life": {
    "t": "Marcus Aurelius' 9 Rules for Life",
@@ -3912,7 +3944,8 @@
    "words": 1139,
    "paid": false,
    "slug": "marcus-aurelius-9-rules-for-life",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-weekly-reading-list-june-16": {
    "t": "The Weekly Reading List - June 16",
@@ -3945,7 +3978,8 @@
    "words": 519,
    "paid": false,
    "slug": "noam-chomskys-inbox",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/breaking-down-with-marcus-aurelius": {
    "t": "Breaking Down with Marcus Aurelius",
@@ -3956,7 +3990,8 @@
    "words": 1325,
    "paid": false,
    "slug": "breaking-down-with-marcus-aurelius",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/why-is-this-thing-called-walking": {
    "t": "Why is this thing called 'Walking Away'?",
@@ -3967,7 +4002,8 @@
    "words": 792,
    "paid": false,
    "slug": "why-is-this-thing-called-walking",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-weekly-reading-list-june-9": {
    "t": "The Weekly Reading List - June 9",
@@ -4000,7 +4036,8 @@
    "words": 2207,
    "paid": false,
    "slug": "gatekeeping-ourselves",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/writing-advice-from-cs-lewis-part-fec": {
    "t": "Writing Advice from C.S. Lewis, Part 2",
@@ -4022,7 +4059,8 @@
    "words": 1218,
    "paid": false,
    "slug": "a-rational-being-is-bound-also-to",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-weekly-reading-list-june-2": {
    "t": "The Weekly Reading List - June 2",
@@ -4066,7 +4104,8 @@
    "words": 993,
    "paid": false,
    "slug": "when-youre-the-object-of-loathing",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-weekly-reading-list-may-26": {
    "t": "The Weekly Reading List - May 26",
@@ -4110,7 +4149,8 @@
    "words": 1342,
    "paid": false,
    "slug": "a-transgression-against-oneself",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-weekly-reading-list": {
    "t": "The Weekly Reading List - May 19",
@@ -4154,7 +4194,8 @@
    "words": 983,
    "paid": false,
    "slug": "anxiety-as-ignorance-of-the-world",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/books-worth-your-time-vol-3": {
    "t": "Books Worth Your Time, Vol. 3",
@@ -4165,7 +4206,8 @@
    "words": 972,
    "paid": false,
    "slug": "books-worth-your-time-vol-3",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/tolkien-on-myth-and-truth": {
    "t": "Tolkien on Myth and Truth",
@@ -4187,7 +4229,8 @@
    "words": 1141,
    "paid": false,
    "slug": "friends-and-those-who-fail-us",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/accept-graciously-let-go-easily": {
    "t": "Accept graciously, let go easily.",
@@ -4198,7 +4241,8 @@
    "words": 512,
    "paid": false,
    "slug": "accept-graciously-let-go-easily",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/books-worth-your-time-part-2": {
    "t": "Books Worth Your Time, Vol. 2",
@@ -4220,7 +4264,8 @@
    "words": 757,
    "paid": false,
    "slug": "disagreement-is-a-sign-of-respect",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-ending-of-each-thing": {
    "t": "The ending of each thing",
@@ -4231,7 +4276,8 @@
    "words": 730,
    "paid": false,
    "slug": "the-ending-of-each-thing",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/lewis-on-reading-old-books": {
    "t": "Lewis on Reading Old Books",
@@ -4242,7 +4288,8 @@
    "words": 1388,
    "paid": false,
    "slug": "lewis-on-reading-old-books",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/books-worth-your-time": {
    "t": "Books Worth Your Time",
@@ -4253,7 +4300,8 @@
    "words": 1380,
    "paid": false,
    "slug": "books-worth-your-time",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-old-obscure-and-lesser-known": {
    "t": "The Old, Obscure, and Lesser-Known",
@@ -4275,7 +4323,8 @@
    "words": 1321,
    "paid": false,
    "slug": "even-stoics-get-the-blues",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/liars-bullshitters-and-gadflies": {
    "t": "Liars, Bullshitters, and Gadflies",
@@ -4286,7 +4335,8 @@
    "words": 3053,
    "paid": false,
    "slug": "liars-bullshitters-and-gadflies",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/scattered-thoughts-part-2": {
    "t": "Scattered Thoughts, Part 2",
@@ -4308,7 +4358,8 @@
    "words": 817,
    "paid": false,
    "slug": "cormac-mccarthy",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/scattered-thoughts-part-1": {
    "t": "Scattered Thoughts, Part 1",
@@ -4330,7 +4381,8 @@
    "words": 976,
    "paid": false,
    "slug": "our-judgments-are-up-to-us",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/thinker-has-a-new-name": {
    "t": "'Thinker' has a new name",
@@ -4341,7 +4393,8 @@
    "words": 999,
    "paid": false,
    "slug": "thinker-has-a-new-name",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/ranganathans-five-laws": {
    "t": "Ranganathan's Five Laws",
@@ -4363,7 +4416,8 @@
    "words": 863,
    "paid": false,
    "slug": "stand-straight-not-straightened",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/everything-is-familiar-and-temporary": {
    "t": "Everything is Familiar and Temporary",
@@ -4374,7 +4428,8 @@
    "words": 768,
    "paid": false,
    "slug": "everything-is-familiar-and-temporary",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/we-become-our-thoughts": {
    "t": "We Become Our Thoughts",
@@ -4385,7 +4440,8 @@
    "words": 1397,
    "paid": false,
    "slug": "we-become-our-thoughts",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/walking-away": {
    "t": "Walking Away",
@@ -4407,7 +4463,8 @@
    "words": 919,
    "paid": false,
    "slug": "some-strange-features-of-stoic-metaphysics",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/more-advice-on-reading-sent-to-a": {
    "t": "More advice on reading, sent to a friend",
@@ -4429,7 +4486,8 @@
    "words": 785,
    "paid": false,
    "slug": "dyeing-your-mind",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/ora-et-labora": {
    "t": "Ora et Labora",
@@ -4451,7 +4509,8 @@
    "words": 984,
    "paid": false,
    "slug": "is-it-easy",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/a-brief-defense-of-stoicism": {
    "t": "A Brief Defense of Stoicism",
@@ -4484,7 +4543,8 @@
    "words": 855,
    "paid": false,
    "slug": "you-havent-yet-achieved-simplicity",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/zamyatins-we": {
    "t": "Zamyatin's 'We'",
@@ -4641,5 +4701,5 @@
    "api": true
   }
  },
- "updated": "2026-11-30T09:57:32+00:00"
+ "updated": "2026-11-30T16:27:16+00:00"
 }
