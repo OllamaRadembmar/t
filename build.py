@@ -88,8 +88,12 @@ class Tagger:
         parts = []
         for raw in kws:
             exact = raw.endswith("$")             # "dune$" → solo la palabra completa (no "Dunedin")
-            k = norm(raw.rstrip("$")).strip()
+            entire = raw.startswith("=")          # "=coming soon" → solo si es el título entero
+            k = norm(raw.lstrip("=").rstrip("$")).strip()
             if not k:
+                continue
+            if entire:
+                parts.append(r"^\s*" + re.escape(k) + r"\s*$")
                 continue
             body = re.escape(k)
             end = r"(?![a-z0-9])" if whole or exact or len(k) <= 3 else ""   # palabras cortas: palabra completa
@@ -611,7 +615,8 @@ def main():
     site_cfg = cfg.get("site", {})
     min_global = float(site_cfg.get("duracion_minima", 0)) * 60
     excl = Tagger._compile(site_cfg.get("excluir_titulos", []), whole=True)
-    dropped = {"cortos": 0, "promo": 0}
+    excl_a = Tagger._compile(site_cfg.get("excluir_articulos", []), whole=True)
+    dropped = {"cortos": 0, "promo": 0, "art_promo": 0}
 
     def keep_video(title, dur, min_secs):
         if excl and excl.search(norm(title)):
@@ -695,6 +700,9 @@ def main():
         for p in posts:
             if not p.get("t") or p.get("skip"):
                 continue
+            if excl_a and excl_a.search(norm(p["t"])):
+                dropped["art_promo"] += 1
+                continue
             aid = short_id(p["url"])
             body = p.get("body") or ""
             words = p.get("words") or (len(text_of(body).split()) if body else 0)
@@ -736,7 +744,7 @@ def main():
     save(DATA / "meta.json", meta)
     save(DATA / "videos.json", {"channels": channels, "videos": videos}, compact=True)
     save(DATA / "articles.json", {"pubs": pubs, "articles": articles}, compact=True)
-    log(f"\n  vídeos excluidos: {dropped['cortos']:,} cortos (< {min_global / 60:g} min) · {dropped['promo']:,} promocionales")
+    log(f"\n  vídeos excluidos: {dropped['cortos']:,} cortos (< {min_global / 60:g} min) · {dropped['promo']:,} promocionales · artículos promocionales excluidos: {dropped['art_promo']:,}")
     log(f"✓ {len(videos):,} vídeos de {len([c for c in channels if not c.get('ext')])} canales "
         f"(+{len([c for c in channels if c.get('ext')])} externos) · {len(articles):,} artículos de {len(pubs)} blogs")
 

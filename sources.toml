@@ -19,7 +19,12 @@ tagline = "Vídeos y lecturas que merecen la pena. Sin algoritmo, sin prisa."
 #  - con alguna de estas palabras COMPLETAS en el título (sin acentos ni mayúsculas;
 #    "promo" no quita "promoción").
 duracion_minima = 5
-excluir_titulos = ["trailer", "teaser", "promo"]
+excluir_titulos = ["trailer", "teaser", "promo", "black friday", "cyber monday", "sorteo", "giveaway", "descuento", "discount", "codigo promocional", "promo code", "patrocinado", "sponsored", "contenido patrocinado"]
+
+# Artículos promocionales que NO se muestran: frases COMPLETAS en el título
+# (anuncios de cursos, ventas, eventos, avisos a suscriptores, patrocinios…).
+# Con "=" delante, solo si es el título entero ("=coming soon").
+excluir_articulos = ["=coming soon", "apuntate", "inscribete", "inscripciones", "a la venta", "preventa", "pre-order", "preorder", "descuento", "discount", "codigo promocional", "promo code", "black friday", "cyber monday", "sorteo", "giveaway", "for paid subscribers", "premium ama", "paid supporters", "founding members", "suscripciones", "subscriptions", "membresia", "membership", "live q&a", "members only", "recordatorio", "calendario de encuentros", "evento", "event", "webinar", "sponsor", "sponsors", "patrocinado", "patrocinio", "upcoming", "ask me anything", "ask me something", "now available", "ya disponible"]
 
 # ---------------------------------------------------------------------------
 #  Núcleos temáticos (chips de filtro). Las palabras clave se comparan sin
@@ -524,3 +529,81 @@ feed = "https://fs.blog/feed/"
 temas = ["Estrategia", "Psicología"]
 peso = 3
 persona = "parrish"
+
+# ---------------------------------------------------------------------------
+#  Añadidos (30 nov 2026)
+# ---------------------------------------------------------------------------
+[[canal]]
+name = "Heavy Mental"
+id = "UCUvhppqJwZ1mVkly-Tj2c9A"
+temas = ["Estrategia", "CPS"]
+peso = 3
+
+[[canal]]
+name = "fgbuenotv · Fundación Gustavo Bueno"
+id = "UCVN6pJ_dOxO2xyqaxgy3fLQ"
+temas = ["Filosofía"]
+peso = 4
+persona = "bueno"
+
+[[blog]]
+name = "Suma Positiva"
+author = "Samuel Gil"
+feed = "https://samuelgil.substack.com/feed"
+substack = true
+temas = ["Estrategia", "IA"]
+peso = 3
+
+[[blog]]
+name = "Future Today"
+author = "David Alayón"
+feed = "https://davidalayon.substack.com/feed"
+substack = true
+temas = ["IA"]
+peso = 3
+
+[[blog]]
+name = "The Micro-Philosopher"
+author = "Paul Musso"
+feed = "https://themicrophilosopher.substack.com/feed"
+substack = true
+temas = ["Filosofía"]
+peso = 3
+
+[[blog]]
+name = "One Useful Thing"
+author = "Ethan Mollick"
+feed = "https://www.oneusefulthing.org/feed"
+substack = true
+temas = ["IA"]
+peso = 4
+
+[[blog]]
+name = "The Algorithmic Bridge"
+author = "Alberto Romero"
+feed = "https://thealgorithmicbridge.substack.com/feed"
+substack = true
+temas = ["IA", "Filosofía de la técnica"]
+peso = 4
+
+[[blog]]
+name = "Commonplace Philosophy"
+author = "Jared Henderson"
+feed = "https://jaredhenderson.substack.com/feed"
+substack = true
+temas = ["Filosofía"]
+peso = 4
+
+[[persona]]
+slug = "dmaria"
+name = "Álvaro D. María"
+bio = "Ensayista. Bitcoin, filosofía del dinero y teoría política."
+match = ["alvaro d. maria", "alvaro d maria", "alvaro de maria", "alvaro d.maria"]
+buscar = ["Álvaro D. María Bitcoin", "Álvaro D. María"]
+
+[[persona]]
+slug = "madrid-casado"
+name = "Carlos Madrid Casado"
+bio = "Filósofo y matemático. Filosofía de la ciencia y materialismo filosófico."
+match = ["carlos madrid casado", "madrid casado"]
+buscar = ["Carlos Madrid Casado", "Carlos Madrid Casado filosofía de la ciencia"]
