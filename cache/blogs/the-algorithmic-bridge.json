@@ -6818,7 +6818,8 @@
    "words": 1825,
    "paid": false,
    "slug": "what-does-an-ai-say-to-another",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-you-may-have-missed-9": {
    "t": "What You May Have Missed #9",
@@ -6840,7 +6841,8 @@
    "words": 1692,
    "paid": false,
    "slug": "galactica-what-dangerous-ai-looks",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/the-ai-empathy-crisis": {
    "t": "The AI Empathy Crisis",
@@ -6851,7 +6853,8 @@
    "words": 1439,
    "paid": false,
    "slug": "the-ai-empathy-crisis",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-you-may-have-missed-8": {
    "t": "What You May Have Missed #8",
@@ -6884,7 +6887,8 @@
    "words": 1580,
    "paid": false,
    "slug": "twitter-elon-musk-and-the-information",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-you-may-have-missed-7": {
    "t": "What You May Have Missed #7",
@@ -6906,7 +6910,8 @@
    "words": 2453,
    "paid": false,
    "slug": "googles-wordcraft-an-ai-writing-tool",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/ais-destiny-was-never-intelligence": {
    "t": "AI’s Destiny Was Never Intelligence",
@@ -6950,7 +6955,8 @@
    "words": 2217,
    "paid": false,
    "slug": "why-ai-is-doomed-without-neuroscience",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-you-may-have-missed-5": {
    "t": "What You May Have Missed #5",
@@ -7005,7 +7011,8 @@
    "words": 2672,
    "paid": false,
    "slug": "an-openai-story-from-hegemon-to-underdog",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-you-may-have-missed-4": {
    "t": "What You May Have Missed #4",
@@ -7027,7 +7034,8 @@
    "words": 2565,
    "paid": false,
    "slug": "life-after-work",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/do-you-also-feel-ai-is-going-too": {
    "t": "Do You Also Feel AI Is Going Too Fast?",
@@ -7071,7 +7079,8 @@
    "words": 2353,
    "paid": false,
    "slug": "why-elon-musks-fear-of-ai-is-misguided",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-you-may-have-missed-2": {
    "t": "What You May Have Missed #2",
@@ -7093,7 +7102,8 @@
    "words": 2757,
    "paid": false,
    "slug": "8-features-make-openais-whisper-the",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/act-1-how-adept-is-building-the-future": {
    "t": "ACT-1: How Adept Is Building the Future of AI with Action Transformers",
@@ -7104,7 +7114,8 @@
    "words": 2860,
    "paid": false,
    "slug": "act-1-how-adept-is-building-the-future",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/what-you-may-have-missed-1-sept-05": {
    "t": "What You May Have Missed #1",
@@ -7170,7 +7181,8 @@
    "words": 938,
    "paid": false,
    "slug": "google-is-making-lamda-available",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/from-siri-to-photoshop-to-google": {
    "t": "From Siri to Photoshop to Google Search—Large AI Models Will Redefine How We Live",
@@ -7192,7 +7204,8 @@
    "words": 1747,
    "paid": false,
    "slug": "stable-diffusion-is-the-most-important",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/a-world-of-homo-sapiens-and-machina": {
    "t": "A World of Homo Sapiens and Machina Sapiens",
@@ -7236,7 +7249,8 @@
    "words": 2613,
    "paid": false,
    "slug": "when-ai-can-revive-the-dead",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/ai-reimagines-10-famous-landscape": {
    "t": "AI Reimagines 10 Famous Landscape Paintings",
@@ -7247,7 +7261,8 @@
    "words": 2271,
    "paid": false,
    "slug": "ai-reimagines-10-famous-landscape",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/gpt-3-wrote-a-paper-about-itself": {
    "t": "GPT-3 Wrote a Paper About Itself",
@@ -7258,7 +7273,8 @@
    "words": 1871,
    "paid": false,
    "slug": "gpt-3-wrote-a-paper-about-itself",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/openai-is-opening-dalle-2": {
    "t": "OpenAI Is Opening DALL·E 2",
@@ -7269,7 +7285,8 @@
    "words": 2217,
    "paid": false,
    "slug": "openai-is-opening-dalle-2",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/why-ill-always-disclose-my-use-of": {
    "t": "Why I'll Always Disclose My Use of AI Writing Tools",
@@ -7280,7 +7297,8 @@
    "words": 1248,
    "paid": false,
    "slug": "why-ill-always-disclose-my-use-of",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/tiktok-is-the-perfect-social-media": {
    "t": "TikTok Is the Perfect Social Media — Here's Why You Should Delete It",
@@ -7302,7 +7320,8 @@
    "words": 1534,
    "paid": false,
    "slug": "ai-emotion-recognition-is-a-pseudoscientific",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/dalle-mini-wonbut-now-openai-is-about": {
    "t": "DALL·E Mini Won—But Now OpenAI Is About to Open DALL·E 2",
@@ -7313,7 +7332,8 @@
    "words": 1809,
    "paid": false,
    "slug": "dalle-mini-wonbut-now-openai-is-about",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/in-search-of-an-algorithm-for-well": {
    "t": "In Search of an Algorithm for Well-Being",
@@ -7324,7 +7344,8 @@
    "words": 1742,
    "paid": false,
    "slug": "in-search-of-an-algorithm-for-well",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/how-the-future-of-music-creation": {
    "t": "How the Future of Music Creation Could Belong to AI",
@@ -7346,7 +7367,8 @@
    "words": 1426,
    "paid": false,
    "slug": "bloom-is-the-most-important-ai-model",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/dalle-2-will-disrupt-art-deeper-than": {
    "t": "DALL·E 2 Will Disrupt Art Deeper Than Photography Did",
@@ -7368,7 +7390,8 @@
    "words": 1736,
    "paid": false,
    "slug": "gpt-4chan-the-worst-ai-ever",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/ai-has-an-invisible-misinformation": {
    "t": "AI Has an Invisible Misinformation Problem",
@@ -7379,7 +7402,8 @@
    "words": 1762,
    "paid": false,
    "slug": "ai-has-an-invisible-misinformation",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/why-is-lamda-sentient-is-an-empty": {
    "t": "Why 'Is LaMDA Sentient?' Is an Empty Question",
@@ -7390,7 +7414,8 @@
    "words": 2349,
    "paid": false,
    "slug": "why-is-lamda-sentient-is-an-empty",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://www.thealgorithmicbridge.com/p/welcome-to-the-algorithmic-bridge": {
    "t": "Welcome to The Algorithmic Bridge",
@@ -7401,8 +7426,9 @@
    "words": 1522,
    "paid": false,
    "slug": "welcome-to-the-algorithmic-bridge",
-   "api": true
+   "api": true,
+   "nobody": true
   }
  },
- "updated": "2026-11-30T16:26:50+00:00"
+ "updated": "2026-12-07T16:32:38+00:00"
 }

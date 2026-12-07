@@ -4555,7 +4555,8 @@
    "words": 1447,
    "paid": false,
    "slug": "zamyatins-we",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/retreating-from-the-world": {
    "t": "Retreating from the World",
@@ -4566,7 +4567,8 @@
    "words": 883,
    "paid": false,
    "slug": "retreating-from-the-world",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/how-a-philosopher-treats-others": {
    "t": "How a Philosopher Treats Others",
@@ -4588,7 +4590,8 @@
    "words": 844,
    "paid": false,
    "slug": "contemplation-and-action",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-best-life": {
    "t": "The Best Life",
@@ -4599,7 +4602,8 @@
    "words": 850,
    "paid": false,
    "slug": "the-best-life",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/philosophy-is-useless": {
    "t": "Philosophy is Useless",
@@ -4621,7 +4625,8 @@
    "words": 812,
    "paid": false,
    "slug": "death-again",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/how-you-can-support-this-newsletter": {
    "t": "How You Can Support This Newsletter",
@@ -4632,7 +4637,8 @@
    "words": 467,
    "paid": false,
    "slug": "how-you-can-support-this-newsletter",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/a-limit-has-been-set-on-your-time": {
    "t": "A Limit Has Been Set On Your Time",
@@ -4643,7 +4649,8 @@
    "words": 637,
    "paid": false,
    "slug": "a-limit-has-been-set-on-your-time",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/this-thing-that-i-am": {
    "t": "This Thing that I Am",
@@ -4654,7 +4661,8 @@
    "words": 1037,
    "paid": false,
    "slug": "this-thing-that-i-am",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/starting-your-day-like-a-stoic": {
    "t": "Starting Your Day Like a Stoic",
@@ -4665,7 +4673,8 @@
    "words": 1210,
    "paid": false,
    "slug": "starting-your-day-like-a-stoic",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/the-first-lesson-of-stoicism": {
    "t": "The First Lesson of Stoicism",
@@ -4676,7 +4685,8 @@
    "words": 1249,
    "paid": false,
    "slug": "the-first-lesson-of-stoicism",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/logistics-and-technical-difficulties": {
    "t": "Logistics and Technical Difficulties",
@@ -4687,7 +4697,8 @@
    "words": 162,
    "paid": false,
    "slug": "logistics-and-technical-difficulties",
-   "api": true
+   "api": true,
+   "nobody": true
   },
   "https://jaredhenderson.substack.com/p/coming-soon": {
    "t": "Coming soon",
@@ -4698,8 +4709,9 @@
    "words": 45,
    "paid": false,
    "slug": "coming-soon",
-   "api": true
+   "api": true,
+   "nobody": true
   }
  },
- "updated": "2026-11-30T16:27:16+00:00"
+ "updated": "2026-12-07T16:32:44+00:00"
 }
