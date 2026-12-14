@@ -1,5 +1,6 @@
 {
  "order": [
+  "HdGW0gjxlfg",
   "tEdx6Tthx2g",
   "B6-J0R7t8j4",
   "fHGBOFJUnHk",
@@ -115,55 +116,55 @@
   "tEdx6Tthx2g": {
    "t": "Las MEJORES OFERTAS para proteger tu PRIVACIDAD | Black Friday 2026",
    "d": 525,
-   "v": 5425,
+   "v": 5690,
    "date": "2026-11-24"
   },
   "B6-J0R7t8j4": {
    "t": "Cómo usar IA sin internet en tu PC con Ollama",
    "d": 482,
-   "v": 2848,
+   "v": 2940,
    "date": "2026-11-12"
   },
   "fHGBOFJUnHk": {
    "t": "Tu propia IA sin depender de la nube | Beelink SEi13 AI",
    "d": 847,
-   "v": 6974,
+   "v": 7026,
    "date": "2026-11-05"
   },
   "kD9DkuQ-4jA": {
    "t": "Jugar en Linux en 2026 es MÁS FÁCIL de lo que crees | NovaCustom V56",
    "d": 606,
-   "v": 3101,
+   "v": 3128,
    "date": "2026-11-01"
   },
   "Qx952DyHtkI": {
    "t": "PlugClaw y PlugMate: privacidad en un USB que (todavía) no recomiendo",
    "d": 958,
-   "v": 7492,
+   "v": 7534,
    "date": "2026-10-20"
   },
   "bTXVI-9y8lM": {
    "t": "El portátil que combina POTENCIA, PRIVACIDAD y SEGURIDAD | NovaCustom V56",
    "d": 687,
-   "v": 18199,
+   "v": 18276,
    "date": "2026-10-13"
   },
   "L26iBulYrHI": {
    "t": "LaLiga está bloqueando Internet: así puedes evitarlo | laligagate",
    "d": 643,
-   "v": 272463,
+   "v": 283000,
    "date": "2026-09-24"
   },
   "9a95qbKFvw0": {
    "t": "Revolut entregó pasaportes y selfies a un falso Gobierno | KYC: Kill Your Customer",
    "d": 644,
-   "v": 5984,
+   "v": 6000,
    "date": "2026-09-17"
   },
   "9R_EXaepNaU": {
    "t": "Tarjeta Visa SIN KYC en 2026: cómo funciona y qué límites tiene",
    "d": 499,
-   "v": 12199,
+   "v": 12000,
    "date": "2026-09-09"
   },
   "RtY2dzKbo9I": {
@@ -223,7 +224,7 @@
   "z0wsdZvSnNA": {
    "t": "¿Es DuckDuckGo realmente privado? La verdad sobre el acuerdo con Microsoft",
    "d": 640,
-   "v": 4600,
+   "v": 4700,
    "date": null
   },
   "JA8YrZaFvvU": {
@@ -241,7 +242,7 @@
   "pDM15pU12eE": {
    "t": "Proton: ¿La Mejor Opción de Privacidad en 2026?",
    "d": 755,
-   "v": 8600,
+   "v": 8800,
    "date": null
   },
   "mZSQxpyZs7k": {
@@ -283,7 +284,7 @@
   "UxErTZdeQnU": {
    "t": "GrapheneOS Rechaza Verificación de Identidad: Por Qué Protege Tu Privacidad",
    "d": 557,
-   "v": 4200,
+   "v": 4300,
    "date": null
   },
   "D2scXkNTC-g": {
@@ -295,7 +296,7 @@
   "UPG557Ga3yI": {
    "t": "¿Proton Mail Entregó Datos al FBI? La Verdad sobre su Privacidad y la Colaboración",
    "d": 571,
-   "v": 4400,
+   "v": 4500,
    "date": null
   },
   "qGQASZaTxYw": {
@@ -367,7 +368,7 @@
   "6lHRvBi6JqA": {
    "t": "La tienda de apps MÁS SEGURA para Android (y no es Google Play)",
    "d": 482,
-   "v": 12000,
+   "v": 13000,
    "date": null
   },
   "HzP69Vj4Aa8": {
@@ -493,7 +494,7 @@
   "HzRXmbhyy-g": {
    "t": "No Cambies el Sistema de tu Teléfono (LineageOS, /e/OS, CalyxOS...)",
    "d": 557,
-   "v": 29000,
+   "v": 30000,
    "date": null
   },
   "1G4Aua0xQV8": {
@@ -511,7 +512,7 @@
   "zxM9xxqtfBQ": {
    "t": "Academia YA Disponible | Te presento Boring Privacy",
    "d": 541,
-   "v": 7300,
+   "v": 7400,
    "date": null
   },
   "3fMrg58oqgE": {
@@ -553,13 +554,13 @@
   "Gz95FJ5ul4k": {
    "t": "CASI me cuesta la PRIVACIDAD | Importancia del PRAGMATISMO",
    "d": 805,
-   "v": 6500,
+   "v": 6600,
    "date": null
   },
   "AIPDaBXxr_8": {
    "t": "TARJETAS sin KYC (Identificación) , mucho CUIDADO!",
    "d": 364,
-   "v": 7700,
+   "v": 7800,
    "date": null
   },
   "uzF0z9O6_jY": {
@@ -771,6 +772,12 @@
    "d": 1193,
    "v": 14000,
    "date": null
+  },
+  "HdGW0gjxlfg": {
+   "t": "Minar Bitcoin en casa con solo 30 W | Nerdaxe Gaia Privacy Edition",
+   "d": 763,
+   "v": 3415,
+   "date": "2026-12-08"
   }
  },
  "meta": {
@@ -778,5 +785,5 @@
   "subs": null,
   "url": "https://www.youtube.com/channel/UCiWK5LDY5nmnMpfGsL7KENQ"
  },
- "updated": "2026-12-07T16:30:37+00:00"
+ "updated": "2026-12-14T21:51:17+00:00"
 }

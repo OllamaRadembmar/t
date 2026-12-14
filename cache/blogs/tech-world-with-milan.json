@@ -646,7 +646,7 @@
    "sub": "I am programmer, interrupted.",
    "date": "2025-02-06",
    "cover": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc24fcff1-96c1-4a39-8891-2784cf03b021_798x705.png",
-   "words": 2651,
+   "words": 2648,
    "paid": false,
    "slug": "context-switching-is-the-main-productivity",
    "api": true,
@@ -1926,7 +1926,20 @@
    "api": true,
    "hasbody": true,
    "ppl": []
+  },
+  "https://newsletter.techworld-with-milan.com/p/which-ai-tool-for-which-job-my-picks": {
+   "t": "Which AI tool for which job? My picks for every task.",
+   "url": "https://newsletter.techworld-with-milan.com/p/which-ai-tool-for-which-job-my-picks",
+   "sub": "AI and me in 2026, part 2: writing, everyday use, what I pay, and which model I use for which job.",
+   "date": "2026-12-10",
+   "cover": "https://substackcdn.com/image/fetch/$s_!Jdh8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F18f874e4-663b-434d-9968-861b4977617d_2560x3200.png",
+   "words": 3891,
+   "paid": false,
+   "slug": "which-ai-tool-for-which-job-my-picks",
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   }
  },
- "updated": "2026-12-07T16:32:09+00:00"
+ "updated": "2026-12-14T21:53:11+00:00"
 }

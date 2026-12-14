@@ -1196,7 +1196,20 @@
    "api": true,
    "hasbody": true,
    "ppl": []
+  },
+  "https://letters.thedankoe.com/p/im-30-if-you-feel-lost-in-your-20s": {
+   "t": "I’m 30. If you feel lost in your 20s, read this.",
+   "url": "https://letters.thedankoe.com/p/im-30-if-you-feel-lost-in-your-20s",
+   "sub": "The secure future you’re looking for doesn’t exist anymore",
+   "date": "2026-12-13",
+   "cover": "https://substack-post-media.s3.amazonaws.com/public/images/70e1b28c-3d9b-4fab-a273-83787664ab7e_1920x1080.jpeg",
+   "words": 3549,
+   "paid": false,
+   "slug": "im-30-if-you-feel-lost-in-your-20s",
+   "api": true,
+   "hasbody": true,
+   "ppl": []
   }
  },
- "updated": "2026-12-07T16:32:08+00:00"
+ "updated": "2026-12-14T21:53:08+00:00"
 }
