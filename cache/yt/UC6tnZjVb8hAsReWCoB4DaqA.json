@@ -1,5 +1,9 @@
 {
  "order": [
+  "fcaSn8v93vY",
+  "MczOgy4l7a0",
+  "KIZIyDUGVtc",
+  "d_uO2LR4v-0",
   "VkPumNT382I",
   "XYzwgs7t07Q",
   "i7K0ib4gzwc",
@@ -1969,19 +1973,19 @@
   "i7K0ib4gzwc": {
    "t": "Los escépticos griegos (II): los filósofos de la mirada atenta · La March",
    "d": 4099,
-   "v": 20844,
+   "v": 21913,
    "date": "2026-11-19"
   },
   "JrgCD5bvY00": {
    "t": "Los escépticos griegos (I): una filosofía de la duda · La March",
    "d": 3582,
-   "v": 15193,
+   "v": 15000,
    "date": "2026-11-17"
   },
   "-HdqxhXhYNw": {
    "t": "Henning Lundkvist: Obsolescencia programada · La March",
    "d": 1603,
-   "v": 6100,
+   "v": 6200,
    "date": null
   },
   "noHp9jrmdYE": {
@@ -1993,7 +1997,7 @@
   "TZhiRfqMXXo": {
    "t": "Calderón de la Barca: vida y escenarios. Sus primeras comedias · La March",
    "d": 3494,
-   "v": 26000,
+   "v": 27000,
    "date": null
   },
   "au0QENiXX1Y": {
@@ -2011,7 +2015,7 @@
   "SHq7hgKSIH4": {
    "t": "Pedro Ponce de León y la restauración del patrimonio histórico · La March",
    "d": 3827,
-   "v": 9400,
+   "v": 9500,
    "date": null
   },
   "Q16okEEz45A": {
@@ -2029,7 +2033,7 @@
   "2TR3xrmh6RA": {
    "t": "Próximas conferencias | Otoño 2026 · La March",
    "d": 69,
-   "v": 18000,
+   "v": 19000,
    "date": null
   },
   "3gnUhEfa6x4": {
@@ -2047,7 +2051,7 @@
   "i8gy5zXhTS8": {
    "t": "Todobarro: una interpretación artesanal del barro cocido · La March",
    "d": 4767,
-   "v": 6800,
+   "v": 6900,
    "date": null
   },
   "d9GtN2xCWgk": {
@@ -2065,13 +2069,13 @@
   "He8QULDTAyg": {
    "t": "Henar Iglesias, renovando el arte plumaria · La March",
    "d": 5018,
-   "v": 4100,
+   "v": 4200,
    "date": null
   },
   "hpxCyZmeggI": {
    "t": "Huella hispánica en los Estados Unidos (II): la Luisiana española en el siglo XVIII · La March",
    "d": 4548,
-   "v": 57000,
+   "v": 58000,
    "date": null
   },
   "nqQww8_1ULY": {
@@ -2083,25 +2087,25 @@
   "htaPTmQyc-o": {
    "t": "Anna Caballé: \"La biografía me lo ha dado casi todo\" · La March",
    "d": 5199,
-   "v": 5100,
+   "v": 5200,
    "date": null
   },
   "tEippBNTomc": {
    "t": "Místicos y guerreros de Oriente (II): samuráis, mito y realidad · La March",
    "d": 4082,
-   "v": 35000,
+   "v": 36000,
    "date": null
   },
   "6evx_ygNMSM": {
    "t": "Místicos y guerreros de Oriente (I): Shaolin, cuna del zen y del kung-fu · La March",
    "d": 3827,
-   "v": 45000,
+   "v": 46000,
    "date": null
   },
   "Y8SOM7Kj4Go": {
    "t": "La palabra en la Antigüedad (VI): Plinio y el Panegírico de Trajano · La March",
    "d": 5086,
-   "v": 17000,
+   "v": 18000,
    "date": null
   },
   "cZ-jZ5JUWsc": {
@@ -2113,13 +2117,13 @@
   "JKXPQaxp-yc": {
    "t": "La palabra en la Antigüedad (IV): Marco Antonio y el funeral de Julio César · La March",
    "d": 5457,
-   "v": 20000,
+   "v": 21000,
    "date": null
   },
   "Mf0ilqmuzWg": {
    "t": "La palabra en la Antigüedad (III): Cicerón y la persuasión · La March",
    "d": 5633,
-   "v": 30000,
+   "v": 31000,
    "date": null
   },
   "ODpT80aBd-c": {
@@ -2137,31 +2141,31 @@
   "iAkLsUZBmac": {
    "t": "Arquitectura popular del Mediterráneo (V): arquitectura moderna que mira hacia atrás · La March",
    "d": 5386,
-   "v": 4100,
+   "v": 4200,
    "date": null
   },
   "zLAGBc1CEgU": {
    "t": "Arquitectura popular del Mediterráneo (IV): casa tradicional balear · La March",
    "d": 3903,
-   "v": 6600,
+   "v": 6700,
    "date": null
   },
   "uyQD5D_6SLM": {
    "t": "La palabra en la Antigüedad (I): el discurso fúnebre de Pericles · La March",
    "d": 4965,
-   "v": 39000,
+   "v": 40000,
    "date": null
   },
   "ghFxu2wjE30": {
    "t": "Juana I (II): una reina que no gobernó · La March",
    "d": 4488,
-   "v": 26000,
+   "v": 27000,
    "date": null
   },
   "4eIHU7QKF64": {
    "t": "Juana I (I): infanta, archiduquesa y princesa · La March",
    "d": 3807,
-   "v": 33000,
+   "v": 34000,
    "date": null
   },
   "4aLoymlwL8I": {
@@ -2185,7 +2189,7 @@
   "RYrM88GBZ5M": {
    "t": "Arquitectura popular del Mediterráneo (I): diálogo y comunidad · La March",
    "d": 5239,
-   "v": 7500,
+   "v": 7600,
    "date": null
   },
   "KuE2FgaSzpk": {
@@ -2203,19 +2207,19 @@
   "69Kv2xiHOA4": {
    "t": "Isabel I (I): una mujer en el trono de Castilla · La March",
    "d": 3743,
-   "v": 61000,
+   "v": 62000,
    "date": null
   },
   "nhy9n3snSbQ": {
    "t": "\"La energía es poder\": debate sobre geopolítica y energía · La March",
    "d": 3854,
-   "v": 5500,
+   "v": 5600,
    "date": null
   },
   "rEQQ7lqvceA": {
    "t": "Bis de junio: una programación de verano · La March",
    "d": 90,
-   "v": 1000,
+   "v": 1100,
    "date": null
   },
   "hh3vpAURU10": {
@@ -2227,7 +2231,7 @@
   "gbzTEb-TOGk": {
    "t": "Tras la huella de Antonio Maura · La March",
    "d": 4822,
-   "v": 5600,
+   "v": 5700,
    "date": null
   },
   "C5nrCD-Cz_M": {
@@ -2257,7 +2261,7 @@
   "Jq3aJ1eBMFs": {
    "t": "Matías Vallés: \"El buen periodista ha de ser traidor\" · La March",
    "d": 5141,
-   "v": 1200,
+   "v": 1300,
    "date": null
   },
   "Wuuej-UPnWM": {
@@ -2269,13 +2273,13 @@
   "3eX4XwXF-V0": {
    "t": "Batallas de la Era de los Tercios (V): Rocroi · La March",
    "d": 4050,
-   "v": 13000,
+   "v": 14000,
    "date": null
   },
   "ryR43b_hHLs": {
    "t": "18. Ahora despertarás de un dulce sueño y no recordarás nada de lo que has escuchado",
    "d": 1181,
-   "v": 3200,
+   "v": 3300,
    "date": null
   },
   "qkG22lsi1_Y": {
@@ -2359,13 +2363,13 @@
   "TrUr8MGfYrE": {
    "t": "Esparta, la otra Grecia (II): grupos olvidados · La March",
    "d": 5608,
-   "v": 50000,
+   "v": 51000,
    "date": null
   },
   "UCb_s3zBsao": {
    "t": "Esparta, la otra Grecia (I): una ciudad como ninguna · La March",
    "d": 5214,
-   "v": 106000,
+   "v": 107000,
    "date": null
   },
   "8A2RAaAMwYY": {
@@ -2383,13 +2387,13 @@
   "Mqyi-oap3-A": {
    "t": "11.  La voz de los ventrílocuos",
    "d": 1510,
-   "v": 1300,
+   "v": 1400,
    "date": null
   },
   "OQoLGpUsSYY": {
    "t": "Josep Borrell: \"Europa no fue pensada para la guerra\"  · La March",
    "d": 5503,
-   "v": 64000,
+   "v": 65000,
    "date": null
   },
   "-dC_j5Xc--c": {
@@ -2437,7 +2441,7 @@
   "fypB110TtVw": {
    "t": "Arturo de Ascanio: maestro de la magia española · La March",
    "d": 313,
-   "v": 2600,
+   "v": 2800,
    "date": null
   },
   "FdnwdmOkAmI": {
@@ -2461,13 +2465,13 @@
   "ZTVq1MRl8w0": {
    "t": "Bienvenidos a la segunda temporada de Simsalabim",
    "d": 105,
-   "v": 1500,
+   "v": 1600,
    "date": null
   },
   "haLGkOL00ko": {
    "t": "Elvira Lindo: \"Al escribir entrego mi corazón, pero no mi vida\" · La March",
    "d": 5549,
-   "v": 5200,
+   "v": 5300,
    "date": null
   },
   "blf1yM77aX0": {
@@ -13741,14 +13745,38 @@
   "XYzwgs7t07Q": {
    "t": "Las órdenes militares medievales (I): El Temple · La March",
    "d": 3993,
-   "v": 49891,
+   "v": 59378,
    "date": "2026-12-05"
   },
   "VkPumNT382I": {
    "t": "Depresión y ansiedad: causas, debates y tabús · La March",
    "d": 3604,
-   "v": 9927,
+   "v": 11254,
    "date": "2026-12-07"
+  },
+  "fcaSn8v93vY": {
+   "t": "Las órdenes militares medievales (IV): Castillos y fortalezas · La March",
+   "d": 4563,
+   "v": 6603,
+   "date": "2026-12-20"
+  },
+  "MczOgy4l7a0": {
+   "t": "Las órdenes militares medievales (III): La Orden de Malta · La March",
+   "d": 4189,
+   "v": 16921,
+   "date": "2026-12-18"
+  },
+  "KIZIyDUGVtc": {
+   "t": "🎶 A partir de enero de 2027, la música clásica cambia de canal en YouTube.",
+   "d": 56,
+   "v": 3632,
+   "date": "2026-12-18"
+  },
+  "d_uO2LR4v-0": {
+   "t": "Las órdenes militares medievales (II): Órdenes ibéricas · La March",
+   "d": 4579,
+   "v": 24000,
+   "date": "2026-12-16"
   }
  },
  "meta": {
@@ -13756,5 +13784,5 @@
   "subs": null,
   "url": "https://www.youtube.com/channel/UC6tnZjVb8hAsReWCoB4DaqA"
  },
- "updated": "2026-12-14T21:51:41+00:00"
+ "updated": "2026-12-21T12:28:49+00:00"
 }

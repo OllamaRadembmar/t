@@ -67,7 +67,7 @@
   "yiTZ6-S6pqQ": {
    "t": "Poetical Outlaws in Conversation with Gary the Hat",
    "d": 4162,
-   "v": 252,
+   "v": 259,
    "ch": "Gary The Hat Productions",
    "chid": "UCPAwKpsS7ZtpMm95AgFzWFw",
    "date": null
@@ -91,7 +91,7 @@
   "-8aUDi6Amfg": {
    "t": "No Roses For Outlaws ( Dark Country Music ) ... Country Cowboys Ballads",
    "d": 409,
-   "v": 23378,
+   "v": 23401,
    "ch": "Dark Country Outlaws",
    "chid": "UC7CFDyabdG7Fw0Q4wORDEBA",
    "date": null
@@ -227,7 +227,7 @@
   "N6aV6KuMQmA": {
    "t": "Day I Forgave Myself - This Song Broke Everyone's Heart | Dark Country Outlaws Music",
    "d": 306,
-   "v": 53116,
+   "v": 53258,
    "ch": "Dark Country Outlaws",
    "chid": "UC7CFDyabdG7Fw0Q4wORDEBA",
    "date": null
@@ -251,7 +251,7 @@
   "1A7Gwclpohc": {
    "t": "Bonnie Parker's Poem, \"The Street Girl,\" Narrated by Brazen Brunhilda",
    "d": 264,
-   "v": 6096,
+   "v": 6105,
    "ch": "BrazenBrunhilda",
    "chid": "UCrVOT0ySkeHWDaV_mZdxyvQ",
    "date": null
@@ -267,7 +267,7 @@
   "vfRJFl5Gsfg": {
    "t": "Stuck On You - Dark Country Music By Dark Country Outlaws",
    "d": 300,
-   "v": 10463,
+   "v": 10489,
    "ch": "Dark Country Outlaws",
    "chid": "UC7CFDyabdG7Fw0Q4wORDEBA",
    "date": null
@@ -291,7 +291,7 @@
   "Wmfo3fvqwUI": {
    "t": "UNTIL DEATH - The best damn Dark Outlaw Country Song out there",
    "d": 436,
-   "v": 4230000,
+   "v": 4236746,
    "ch": "Dark Outlaw",
    "chid": "UCgoC0dkhloNa8aV1h3-b6AQ",
    "date": null
@@ -323,7 +323,7 @@
   "IDtejpdcacQ": {
    "t": "The Weight I Carry - Dark Country Ballad | Dark Country Outlaws",
    "d": 260,
-   "v": 55155,
+   "v": 55632,
    "ch": "Dark Country Outlaws",
    "chid": "UC7CFDyabdG7Fw0Q4wORDEBA",
    "date": null
@@ -347,15 +347,15 @@
   "bdLITBzk4es": {
    "t": "Paterson - Poetic Cinematography",
    "d": 343,
-   "v": null,
-   "ch": "YouTube",
-   "chid": null,
+   "v": 2435,
+   "ch": "Angus Davies",
+   "chid": "UC4eJH3lt1rfspAA1LRYTudA",
    "date": null
   },
   "xN3Ce3ttPAA": {
    "t": "Hen March Outlaws Cops",
    "d": 298,
-   "v": 25,
+   "v": 27,
    "ch": "Button Poetry - Topic",
    "chid": "UCVo7U4eLlL1Vv7F9fX9OMEw",
    "date": null
@@ -387,7 +387,7 @@
   "fkZL_ohB9oI": {
    "t": "In The Event Of My Demise",
    "d": 280,
-   "v": 363692,
+   "v": 373799,
    "ch": "The Outlawz - Topic",
    "chid": "UC2_Oh1haB4K-Kp7PjHqGpAg",
    "date": null
@@ -411,7 +411,7 @@
   "wzkGvlpI55M": {
    "t": "Forever And Ever, Amen - Dark Country Music | Outlaw Blues",
    "d": 379,
-   "v": 87830,
+   "v": 88066,
    "ch": "Dark Country Outlaws",
    "chid": "UC7CFDyabdG7Fw0Q4wORDEBA",
    "date": null
@@ -467,7 +467,7 @@
   "d4e-0Y_3EJM": {
    "t": "Take Me With You - Dark Country Music | Outlaw Blues Song",
    "d": 378,
-   "v": 9353,
+   "v": 9386,
    "ch": "Dark Country Outlaws",
    "chid": "UC7CFDyabdG7Fw0Q4wORDEBA",
    "date": null
@@ -483,7 +483,7 @@
   "sCByUB6ABTg": {
    "t": "Voice That Never Came Back - Dark Country Music",
    "d": 460,
-   "v": 121268,
+   "v": 121518,
    "ch": "Dark Country Outlaws",
    "chid": "UC7CFDyabdG7Fw0Q4wORDEBA",
    "date": null
@@ -667,7 +667,7 @@
   "oePrUzkK1sI": {
    "t": "The Cross Was Enough - Dark Country Ballad | Outlaw Blues",
    "d": 459,
-   "v": 16573,
+   "v": 16600,
    "ch": "Dark Country Outlaws",
    "chid": "UC7CFDyabdG7Fw0Q4wORDEBA",
    "date": null
@@ -683,7 +683,7 @@
   "ZF5Yv1nyV7s": {
    "t": "Black Bart - The Poet Bandit",
    "d": 3077,
-   "v": 80799,
+   "v": 81735,
    "ch": "The Wild West Extravaganza",
    "chid": "UC-_yi1a4sVww0nyaeN8i_MA",
    "date": null
@@ -711,7 +711,39 @@
    "ch": "Andrew Thomas Visuals",
    "chid": "UCT1F_Ge6rHDIGg5nd76pHHg",
    "date": null
+  },
+  "_aqUuRNzpVE": {
+   "t": "Chicken Yard Outlaws",
+   "d": 350,
+   "v": 2,
+   "ch": "Pages from Pop",
+   "chid": "UCRNEgSlsKCQ2YWjnsZpNkKA",
+   "date": null
+  },
+  "7WJdOM2kgDs": {
+   "t": "Romantic Outlaws: The Extraordinary Lives of Mary Wollstonecraft & Mary Shelley",
+   "d": 4397,
+   "v": 19036,
+   "ch": "Library of Congress",
+   "chid": "UCbObxjfi3W9YKnDS0PgadNA",
+   "date": null
+  },
+  "0snglP9wkBc": {
+   "t": "Johnny Paycheck-The Outlaw's Prayer",
+   "d": 302,
+   "v": 589741,
+   "ch": "MyJustified",
+   "chid": "UCe4kwpun7W7IapkHx8AaOTQ",
+   "date": null
+  },
+  "fyzXhP15oE8": {
+   "t": "Outlaw Country Rap Music & Southern Rock Rap Playlist - Vol. 37 | Southern Hip Hop Music For Outlaws",
+   "d": 1479,
+   "v": 10656,
+   "ch": "AMAPIANO SANCTUARY",
+   "chid": "UCxxXDOGtlWNzyfMon3Ki6pg",
+   "date": null
   }
  },
- "updated": "2026-12-14T21:52:02+00:00"
+ "updated": "2026-12-21T12:29:05+00:00"
 }
